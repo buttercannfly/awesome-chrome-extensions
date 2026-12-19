@@ -1,0 +1,17 @@
+{
+  "name": "Refined GitHub",
+  "url": "https://github.com/refined-github/refined-github",
+  "description": "Open-source browser extension that simplifies the GitHub interface and adds useful workflow features for developers.",
+  "category": "developer-tools",
+  "tags": [
+    "github",
+    "devtools",
+    "open-source"
+  ],
+  "github": "https://github.com/refined-github/refined-github",
+  "license": "MIT",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

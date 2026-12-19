@@ -1,0 +1,15 @@
+{
+  "name": "Example Chrome Extension",
+  "url": "https://github.com/example/example-chrome-extension",
+  "description": "Lightweight Manifest V3 Chrome extension adding AI productivity workflows to any tab.",
+  "category": "ai-browser-agents",
+  "tags": [
+    "chrome-extension",
+    "mv3",
+    "ai"
+  ],
+  "github": "https://github.com/example/example-chrome-extension",
+  "license": "MIT",
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}

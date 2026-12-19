@@ -1,0 +1,17 @@
+{
+  "name": "Dark Reader",
+  "url": "https://github.com/darkreader/darkreader",
+  "description": "Open-source browser extension that creates adjustable dark themes on websites for eye comfort and accessibility.",
+  "category": "design-accessibility",
+  "tags": [
+    "dark-mode",
+    "accessibility",
+    "open-source"
+  ],
+  "github": "https://github.com/darkreader/darkreader",
+  "license": "MIT",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

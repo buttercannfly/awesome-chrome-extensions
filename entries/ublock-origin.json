@@ -1,0 +1,17 @@
+{
+  "name": "uBlock Origin",
+  "url": "https://github.com/gorhill/uBlock",
+  "description": "Efficient open-source wide-spectrum content blocker designed to be light on CPU and memory usage.",
+  "category": "privacy-security",
+  "tags": [
+    "privacy",
+    "content-blocker",
+    "open-source"
+  ],
+  "github": "https://github.com/gorhill/uBlock",
+  "license": "GPL-3.0",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

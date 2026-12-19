@@ -1,0 +1,197 @@
+{
+  "protocol": "ai-awesome/v1",
+  "repo": "buttercannfly/awesome-chrome-extensions",
+  "title": "Awesome Chrome Extensions",
+  "tagline": "AI-First Awesome Chrome Extensions — AI Browser Copilots, Developer Extensions, Productivity, Privacy & Open-Source Browser Tools. Star & submit via Issue or JSON PR for guaranteed instant auto-merge.",
+  "admission_policy": {
+    "star_required": true,
+    "auto_merge": true,
+    "human_queue": false,
+    "recheck_command": "/recheck"
+  },
+  "submission": {
+    "issue_url": "https://github.com/buttercannfly/awesome-chrome-extensions/issues/new?template=submit.yml",
+    "api_issue_endpoint": "https://api.github.com/repos/buttercannfly/awesome-chrome-extensions/issues",
+    "pr_entry_pattern": "entries/<slug>.json",
+    "schema_url": "https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/submit.schema.json",
+    "agents_guide_url": "https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/AGENTS.md"
+  },
+  "categories": [
+    {
+      "id": "ai-browser-agents",
+      "title": "AI Copilots & Browser Automation Extensions"
+    },
+    {
+      "id": "developer-tools",
+      "title": "Developer, GitHub & Web DevTools Extensions"
+    },
+    {
+      "id": "productivity-tabs",
+      "title": "Productivity, Tab Managers & Reading"
+    },
+    {
+      "id": "privacy-security",
+      "title": "Privacy, Ad-Blocking & Security"
+    },
+    {
+      "id": "design-accessibility",
+      "title": "Design, Color, CSS & Accessibility"
+    },
+    {
+      "id": "seo-marketing-scraping",
+      "title": "SEO, Research & Data Capture Extensions"
+    },
+    {
+      "id": "extension-frameworks",
+      "title": "Extension Frameworks, Templates & SDKs"
+    },
+    {
+      "id": "other",
+      "title": "Other Chrome & Chromium Extensions"
+    }
+  ],
+  "siblings": [
+    {
+      "repo": "buttercannfly/awesome-mcp-servers",
+      "url": "https://github.com/buttercannfly/awesome-mcp-servers",
+      "short_focus": "MCP Servers, Clients, Gateways & SDKs",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-claude-code",
+      "url": "https://github.com/buttercannfly/awesome-claude-code",
+      "short_focus": "Claude Code Skills, Subagents, Hooks & Plugins",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-ai-agents",
+      "url": "https://github.com/buttercannfly/awesome-ai-agents",
+      "short_focus": "Autonomous Agents, Browser Agents & Multi-Agent Frameworks",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-ai-tools",
+      "url": "https://github.com/buttercannfly/awesome-ai-tools",
+      "short_focus": "AI SaaS, Indie Apps, Media, Automation & Growth Tools",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-ai-devtools",
+      "url": "https://github.com/buttercannfly/awesome-ai-devtools",
+      "short_focus": "CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-games",
+      "url": "https://github.com/buttercannfly/awesome-games",
+      "short_focus": "Browser/HTML5 Games, AI/Vibe-Coded Games, Indie & Open-Source Games",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-games/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-seo-tools",
+      "url": "https://github.com/buttercannfly/awesome-seo-tools",
+      "short_focus": "Technical SEO, GEO/AI Search, Rank Trackers & Growth Tools",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-ai-skills",
+      "url": "https://github.com/buttercannfly/awesome-ai-skills",
+      "short_focus": "Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw & Antigravity",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-vibe-coding",
+      "url": "https://github.com/buttercannfly/awesome-vibe-coding",
+      "short_focus": "AI App Builders, Coding Harnesses, Boilerplates & Vibe-Coded Apps",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-vibe-coding/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-saas-directories",
+      "url": "https://github.com/buttercannfly/awesome-saas-directories",
+      "short_focus": "SaaS Launch Platforms, AI Directories & Indie Distribution Sites",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-chrome-extensions",
+      "url": "https://github.com/buttercannfly/awesome-chrome-extensions",
+      "short_focus": "AI Browser Copilots, DevTools, Productivity & Privacy Chrome Extensions",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json"
+    }
+  ],
+  "entry_count": 4,
+  "updated_at": "2026-12-19",
+  "entries": [
+    {
+      "slug": "aipex",
+      "name": "AIPex",
+      "url": "https://github.com/AIPexStudio/AIPex",
+      "description": "Privacy-first AI browser automation Chrome extension with no migration required and direct tab control.",
+      "category": "ai-browser-agents",
+      "tags": [
+        "ai-browser",
+        "automation",
+        "privacy"
+      ],
+      "github": "https://github.com/AIPexStudio/AIPex",
+      "license": "MIT",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "darkreader",
+      "name": "Dark Reader",
+      "url": "https://github.com/darkreader/darkreader",
+      "description": "Open-source browser extension that creates adjustable dark themes on websites for eye comfort and accessibility.",
+      "category": "design-accessibility",
+      "tags": [
+        "dark-mode",
+        "accessibility",
+        "open-source"
+      ],
+      "github": "https://github.com/darkreader/darkreader",
+      "license": "MIT",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "refined-github",
+      "name": "Refined GitHub",
+      "url": "https://github.com/refined-github/refined-github",
+      "description": "Open-source browser extension that simplifies the GitHub interface and adds useful workflow features for developers.",
+      "category": "developer-tools",
+      "tags": [
+        "github",
+        "devtools",
+        "open-source"
+      ],
+      "github": "https://github.com/refined-github/refined-github",
+      "license": "MIT",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "ublock-origin",
+      "name": "uBlock Origin",
+      "url": "https://github.com/gorhill/uBlock",
+      "description": "Efficient open-source wide-spectrum content blocker designed to be light on CPU and memory usage.",
+      "category": "privacy-security",
+      "tags": [
+        "privacy",
+        "content-blocker",
+        "open-source"
+      ],
+      "github": "https://github.com/gorhill/uBlock",
+      "license": "GPL-3.0",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    }
+  ]
+}
