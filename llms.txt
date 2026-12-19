@@ -2,7 +2,7 @@
 
 > Curated directory of AI browser extensions, developer tools, productivity, and privacy Chrome extensions with automated CI quality checks and fast auto-merge.
 
-## Protocol: ai-awesome/v1.1
+## Protocol: ai-awesome/v1.2
 - Automated CI quality checks run on every submission: live HTTPS reachability, GitHub public non-archived/non-fork check, active maintenance (GitHub repos must have a push within the last 180 days.), JSON schema, URL deduplication, and anti-fluff description hygiene.
 - No minimum project star count. Star check runs after quality checks pass as a lightweight community anti-spam gate.
 - Dual submission channels: zero-fork IssueOps or single-file PR (`entries/<slug>.json`). Recovery command: `/recheck`.
@@ -19,6 +19,7 @@ gh issue comment <ISSUE_NUMBER> --repo buttercannfly/awesome-chrome-extensions -
 ai-browser-agents, developer-tools, productivity-tabs, privacy-security, design-accessibility, seo-marketing-scraping, extension-frameworks, other
 
 ## Machine-Readable Endpoints
+- Searchable Web Directory: https://buttercannfly.github.io/awesome/chrome-extensions/
 - AGENTS.md: https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/AGENTS.md
 - Schema: https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/submit.schema.json
 - Complete JSON Index (80 entries): https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json
