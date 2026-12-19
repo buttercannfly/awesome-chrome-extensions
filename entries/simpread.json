@@ -1,0 +1,21 @@
+{
+  "name": "simpread",
+  "url": "https://github.com/Kenshin/simpread",
+  "description": "简悦 ( SimpRead ) - 让你瞬间进入沉浸式阅读的扩展",
+  "category": "developer-tools",
+  "tags": [
+    "chrome",
+    "chrome-extension",
+    "crx",
+    "firefox"
+  ],
+  "github": "https://github.com/Kenshin/simpread",
+  "license": "GPL-3.0",
+  "stars": 8758,
+  "language": "JavaScript",
+  "pushed_at": "2026-09-05",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

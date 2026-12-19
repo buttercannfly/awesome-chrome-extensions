@@ -1,0 +1,21 @@
+{
+  "name": "h5player",
+  "url": "https://github.com/xxxily/h5player",
+  "description": "This software supports all audio and video websites, such as TikTok, YouTube, Bilibili, TED, Instagram, Twitter, etc. Features include: variable playback speed, screen capture, video download, custom settings, and...",
+  "category": "design-accessibility",
+  "tags": [
+    "chrome-extension",
+    "h5player",
+    "player",
+    "tampermonkey"
+  ],
+  "github": "https://github.com/xxxily/h5player",
+  "license": "GPL-3.0",
+  "stars": 3809,
+  "language": "TypeScript",
+  "pushed_at": "2026-08-22",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

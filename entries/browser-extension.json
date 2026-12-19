@@ -1,0 +1,21 @@
+{
+  "name": "Browser Extension",
+  "url": "https://github.com/libredirect/browser_extension",
+  "description": "A browser extension that redirects popular sites to alternative privacy friendly frontends",
+  "category": "privacy-security",
+  "tags": [
+    "bibliogram",
+    "chrome-extension",
+    "firefox-extension",
+    "invidious"
+  ],
+  "github": "https://github.com/libredirect/browser_extension",
+  "license": "GPL-3.0",
+  "stars": 4125,
+  "language": "JSON",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

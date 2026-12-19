@@ -1,0 +1,21 @@
+{
+  "name": "Page Assist",
+  "url": "https://github.com/n4ze3m/page-assist",
+  "description": "Use your locally running AI models to assist you in your web browsing",
+  "category": "ai-browser-agents",
+  "tags": [
+    "chat-application",
+    "chrome-extension",
+    "localllm",
+    "ollama"
+  ],
+  "github": "https://github.com/n4ze3m/page-assist",
+  "license": "MIT",
+  "stars": 8384,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-13",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

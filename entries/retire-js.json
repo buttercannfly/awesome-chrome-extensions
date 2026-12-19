@@ -1,0 +1,21 @@
+{
+  "name": "retire.js",
+  "url": "https://github.com/RetireJS/retire.js",
+  "description": "scanner detecting the use of JavaScript libraries with known vulnerabilities. Can also generate an SBOM of the libraries it finds.",
+  "category": "privacy-security",
+  "tags": [
+    "build-tool",
+    "chrome-extension",
+    "firefox-extension",
+    "grunt-plugins"
+  ],
+  "github": "https://github.com/RetireJS/retire.js",
+  "license": "Apache-2.0",
+  "stars": 4231,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

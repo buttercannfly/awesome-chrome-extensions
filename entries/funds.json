@@ -1,0 +1,21 @@
+{
+  "name": "funds",
+  "url": "https://github.com/x2rr/funds",
+  "description": "自选基金助手是一款Chrome扩展，用来快速获取关注基金的实时数据，查看自选基金的实时估值情况",
+  "category": "developer-tools",
+  "tags": [
+    "chrome",
+    "chrome-extension",
+    "echarts",
+    "fund"
+  ],
+  "github": "https://github.com/x2rr/funds",
+  "license": "GPL-3.0",
+  "stars": 3232,
+  "language": "Vue",
+  "pushed_at": "2026-07-22",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

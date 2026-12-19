@@ -1,0 +1,20 @@
+{
+  "name": "Chromium Web Store",
+  "url": "https://github.com/NeverDecaf/chromium-web-store",
+  "description": "Allows adding extensions from chrome web store on ungoogled-chromium. Also adds semi-automatic extension updating.",
+  "category": "other",
+  "tags": [
+    "chrome-extension",
+    "chromium",
+    "ungoogled-chromium"
+  ],
+  "github": "https://github.com/NeverDecaf/chromium-web-store",
+  "license": "MIT",
+  "stars": 3396,
+  "language": "JavaScript",
+  "pushed_at": "2026-09-06",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

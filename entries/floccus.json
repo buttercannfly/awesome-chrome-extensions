@@ -1,0 +1,21 @@
+{
+  "name": "floccus",
+  "url": "https://github.com/floccusaddon/floccus",
+  "description": "cloud: Sync your bookmarks privately across browsers and devices",
+  "category": "seo-marketing-scraping",
+  "tags": [
+    "bookmark",
+    "bookmarks",
+    "browser-bookmarks",
+    "chrome"
+  ],
+  "github": "https://github.com/floccusaddon/floccus",
+  "license": "MPL-2.0",
+  "stars": 8831,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

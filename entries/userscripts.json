@@ -1,0 +1,20 @@
+{
+  "name": "UserScripts",
+  "url": "https://github.com/hoothin/UserScripts",
+  "description": "Greasemonkey scripts ( Pagetual / Picviewer CE+ / DownloadAllContent ) 油猴腳本集 ユーザースクリプト集",
+  "category": "design-accessibility",
+  "tags": [
+    "add-on",
+    "auto-scroll",
+    "autopager",
+    "autopagerize"
+  ],
+  "github": "https://github.com/hoothin/UserScripts",
+  "stars": 4407,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-15",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

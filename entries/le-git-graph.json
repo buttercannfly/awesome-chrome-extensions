@@ -1,0 +1,21 @@
+{
+  "name": "Le Git Graph",
+  "url": "https://github.com/NirmalScaria/le-git-graph",
+  "description": "Browser extension to add git graph to GitHub website.",
+  "category": "developer-tools",
+  "tags": [
+    "chrome-extension",
+    "collaborate",
+    "git-graph",
+    "github"
+  ],
+  "github": "https://github.com/NirmalScaria/le-git-graph",
+  "license": "MIT",
+  "stars": 5850,
+  "language": "JavaScript",
+  "pushed_at": "2026-07-25",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

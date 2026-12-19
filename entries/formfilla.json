@@ -1,0 +1,21 @@
+{
+  "name": "FormFilla",
+  "url": "https://github.com/AhmadHassan-BTed/FormFilla",
+  "description": "About A local-first browser extension that fills job-application forms from local JSON profile data and files. Matches are computed deterministically via multi-signal scoring, structural repeated-block detection, and...",
+  "category": "privacy-security",
+  "tags": [
+    "autofill",
+    "bipartite-matching",
+    "chrome-extension",
+    "extension"
+  ],
+  "github": "https://github.com/AhmadHassan-BTed/FormFilla",
+  "license": "MIT",
+  "stars": 4618,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-06",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

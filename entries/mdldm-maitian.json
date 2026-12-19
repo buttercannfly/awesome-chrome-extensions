@@ -1,0 +1,21 @@
+{
+  "name": "Mdldm Maitian",
+  "url": "https://github.com/CzzzzzzJ/mdldm-maitian",
+  "description": "麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏",
+  "category": "productivity-tabs",
+  "tags": [
+    "automation",
+    "chrome-extension",
+    "creator-tools",
+    "dashboard"
+  ],
+  "github": "https://github.com/CzzzzzzJ/mdldm-maitian",
+  "license": "MIT",
+  "stars": 3220,
+  "language": "C",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

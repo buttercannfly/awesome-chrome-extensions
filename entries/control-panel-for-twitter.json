@@ -1,0 +1,20 @@
+{
+  "name": "Control Panel For Twitter",
+  "url": "https://github.com/insin/control-panel-for-twitter",
+  "description": "Browser extension which gives you more control over your Twitter timeline and adds missing features and UI improvements - for desktop and mobile",
+  "category": "productivity-tabs",
+  "tags": [
+    "chrome-extension",
+    "edge-extension",
+    "firefox-addon",
+    "legal-comedy"
+  ],
+  "github": "https://github.com/insin/control-panel-for-twitter",
+  "stars": 2740,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

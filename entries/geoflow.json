@@ -1,0 +1,21 @@
+{
+  "name": "GEOFlow",
+  "url": "https://github.com/yaojingang/GEOFlow",
+  "description": "Open-source GEO content engineering and multi-site distribution platform with AI quality inspection, illustrated admin help, hosted sites, browser-assisted publishing, and signed updates.",
+  "category": "ai-browser-agents",
+  "tags": [
+    "ai",
+    "chrome-extension",
+    "cms",
+    "content-automation"
+  ],
+  "github": "https://github.com/yaojingang/GEOFlow",
+  "license": "AGPL-3.0",
+  "stars": 4310,
+  "language": "PHP",
+  "pushed_at": "2026-12-14",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

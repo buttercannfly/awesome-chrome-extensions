@@ -1,0 +1,19 @@
+{
+  "name": "Immersive Translate",
+  "url": "https://github.com/immersive-translate/immersive-translate",
+  "description": "沉浸式双语网页翻译扩展 , 支持输入框翻译， 鼠标悬停翻译， PDF, Epub, 字幕文件, TXT 文件翻译 - Immersive Dual Web Page Translation Extension",
+  "category": "productivity-tabs",
+  "tags": [
+    "chrome-extension",
+    "safari-extension",
+    "translation",
+    "userscript"
+  ],
+  "github": "https://github.com/immersive-translate/immersive-translate",
+  "stars": 20058,
+  "pushed_at": "2026-12-15",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "yomitan",
+  "url": "https://github.com/yomidevs/yomitan",
+  "description": "Pop-up dictionary browser extension for language learning. Successor to Yomichan.",
+  "category": "productivity-tabs",
+  "tags": [
+    "anki",
+    "chrome",
+    "chrome-extension",
+    "dictionaries"
+  ],
+  "github": "https://github.com/yomidevs/yomitan",
+  "license": "GPL-3.0",
+  "stars": 3005,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

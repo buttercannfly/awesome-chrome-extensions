@@ -1,0 +1,21 @@
+{
+  "name": "Chrome Extension Typescript Starter",
+  "url": "https://github.com/chibat/chrome-extension-typescript-starter",
+  "description": "Chrome Extension TypeScript Starter",
+  "category": "developer-tools",
+  "tags": [
+    "boilerplate",
+    "chrome-extension",
+    "react",
+    "starter"
+  ],
+  "github": "https://github.com/chibat/chrome-extension-typescript-starter",
+  "license": "MIT",
+  "stars": 2822,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-06",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

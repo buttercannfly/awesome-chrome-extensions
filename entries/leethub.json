@@ -1,0 +1,21 @@
+{
+  "name": "LeetHub",
+  "url": "https://github.com/QasimWani/LeetHub",
+  "description": "Automatically sync your leetcode solutions to your github account - top 5 trending GitHub repository",
+  "category": "developer-tools",
+  "tags": [
+    "chrome",
+    "chrome-extension",
+    "coding-interviews",
+    "github"
+  ],
+  "github": "https://github.com/QasimWani/LeetHub",
+  "license": "MIT",
+  "stars": 4368,
+  "language": "JavaScript",
+  "pushed_at": "2026-06-22",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

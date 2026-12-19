@@ -1,0 +1,21 @@
+{
+  "name": "Github Chinese",
+  "url": "https://github.com/setube/github-chinese",
+  "description": "把 GitHub 界面翻译成简体中文、繁体中文的浏览器扩展，支持企业版站点；附带下载加速、搜索净化、自动加载、图片预览、下载次数、新标签页打开、下载文件夹、中文自述文件、更新时间着色（Chrome、Edge、Firefox、Safari）",
+  "category": "developer-tools",
+  "tags": [
+    "chinese-localization",
+    "chrome-extension",
+    "edge-extension",
+    "firefox-extension"
+  ],
+  "github": "https://github.com/setube/github-chinese",
+  "license": "MIT",
+  "stars": 2824,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

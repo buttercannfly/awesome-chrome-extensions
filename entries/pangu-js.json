@@ -1,0 +1,21 @@
+{
+  "name": "pangu.js",
+  "url": "https://github.com/vinta/pangu.js",
+  "description": "Opinionated paranoid text spacing in JavaScript, with on-device AI semantic judgment",
+  "category": "ai-browser-agents",
+  "tags": [
+    "ai",
+    "chrome-extension",
+    "gemini-nano",
+    "javascript"
+  ],
+  "github": "https://github.com/vinta/pangu.js",
+  "license": "MIT",
+  "stars": 4879,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-13",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

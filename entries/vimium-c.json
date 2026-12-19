@@ -1,0 +1,20 @@
+{
+  "name": "Vimium C",
+  "url": "https://github.com/gdh1995/vimium-c",
+  "description": "A keyboard shortcut browser extension for keyboard-based navigation and tab operations with an advanced omnibar",
+  "category": "productivity-tabs",
+  "tags": [
+    "chrome-extension",
+    "edge-extension",
+    "firefox-webextension",
+    "keyboard-assistance"
+  ],
+  "github": "https://github.com/gdh1995/vimium-c",
+  "stars": 4693,
+  "language": "TypeScript",
+  "pushed_at": "2026-11-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

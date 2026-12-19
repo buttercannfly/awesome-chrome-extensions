@@ -1,0 +1,21 @@
+{
+  "name": "Gemini Watermark Remover",
+  "url": "https://github.com/GargantuaX/gemini-watermark-remover",
+  "description": "A high-performance, 100% client-side tool for removing Gemini AI image & video watermarks. Built with pure JavaScript using mathematically precise Reverse Alpha Blending. / 基于 JavaScript 的纯浏览器端 Gemini AI...",
+  "category": "ai-browser-agents",
+  "tags": [
+    "chrome-extension",
+    "gemini",
+    "gemini-video-watermark-r",
+    "gemini-watermark-remover"
+  ],
+  "github": "https://github.com/GargantuaX/gemini-watermark-remover",
+  "license": "MIT",
+  "stars": 5858,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-14",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

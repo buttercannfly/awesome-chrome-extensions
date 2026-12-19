@@ -1,0 +1,21 @@
+{
+  "name": "Obsidian Clipper",
+  "url": "https://github.com/obsidianmd/obsidian-clipper",
+  "description": "Highlight and capture the web in your favorite browser. The official Web Clipper extension for Obsidian.",
+  "category": "design-accessibility",
+  "tags": [
+    "brave",
+    "browser-extension",
+    "chrome",
+    "chrome-extension"
+  ],
+  "github": "https://github.com/obsidianmd/obsidian-clipper",
+  "license": "MIT",
+  "stars": 5908,
+  "language": "TypeScript",
+  "pushed_at": "2026-11-29",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

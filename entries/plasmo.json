@@ -1,0 +1,21 @@
+{
+  "name": "plasmo",
+  "url": "https://github.com/PlasmoHQ/plasmo",
+  "description": "The Browser Extension Framework",
+  "category": "developer-tools",
+  "tags": [
+    "browser-extension",
+    "bundler",
+    "chrome-extension",
+    "edge-addon"
+  ],
+  "github": "https://github.com/PlasmoHQ/plasmo",
+  "license": "MIT",
+  "stars": 13362,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

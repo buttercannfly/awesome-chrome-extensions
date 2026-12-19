@@ -1,0 +1,21 @@
+{
+  "name": "extension.js",
+  "url": "https://github.com/extension-js/extension.js",
+  "description": "The cross-browser extension framework.",
+  "category": "developer-tools",
+  "tags": [
+    "browser-extension",
+    "build-tool",
+    "chrome-extension",
+    "chrome-extensions"
+  ],
+  "github": "https://github.com/extension-js/extension.js",
+  "license": "MIT",
+  "stars": 5236,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

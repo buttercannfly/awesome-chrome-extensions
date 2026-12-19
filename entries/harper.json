@@ -1,0 +1,21 @@
+{
+  "name": "harper",
+  "url": "https://github.com/Automattic/harper",
+  "description": "Offline, privacy-first grammar checker. Fast, open-source, Rust-powered",
+  "category": "privacy-security",
+  "tags": [
+    "chrome-extension",
+    "developer-tools",
+    "english-language",
+    "grammar-checker"
+  ],
+  "github": "https://github.com/Automattic/harper",
+  "license": "Apache-2.0",
+  "stars": 18510,
+  "language": "Rust",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Web Clipper",
+  "url": "https://github.com/webclipper/web-clipper",
+  "description": "For Notion,OneNote,Bear,Yuque,Joplin。Clip anything to anywhere",
+  "category": "seo-marketing-scraping",
+  "tags": [
+    "chrome-extension",
+    "notion",
+    "onenote",
+    "readability"
+  ],
+  "github": "https://github.com/webclipper/web-clipper",
+  "stars": 6888,
+  "language": "TypeScript",
+  "pushed_at": "2026-11-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

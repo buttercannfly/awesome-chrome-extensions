@@ -1,0 +1,21 @@
+{
+  "name": "chatGPTBox",
+  "url": "https://github.com/ChatGPTBox-dev/chatGPTBox",
+  "description": "Integrating ChatGPT into your browser deeply, everything you need is here",
+  "category": "ai-browser-agents",
+  "tags": [
+    "browser-extension",
+    "chatgpt",
+    "chrome-extension",
+    "edge-extension"
+  ],
+  "github": "https://github.com/ChatGPTBox-dev/chatGPTBox",
+  "license": "MIT",
+  "stars": 10801,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

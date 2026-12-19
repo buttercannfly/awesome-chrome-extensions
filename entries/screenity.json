@@ -1,0 +1,21 @@
+{
+  "name": "screenity",
+  "url": "https://github.com/alyssaxuu/screenity",
+  "description": "The free and privacy-friendly screen recorder with no limits",
+  "category": "privacy-security",
+  "tags": [
+    "annotation",
+    "annotation-tool",
+    "audio",
+    "camera"
+  ],
+  "github": "https://github.com/alyssaxuu/screenity",
+  "license": "GPL-3.0",
+  "stars": 19087,
+  "language": "JavaScript",
+  "pushed_at": "2026-11-25",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

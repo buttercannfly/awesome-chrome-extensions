@@ -1,0 +1,21 @@
+{
+  "name": "ReplaceGoogleCDN",
+  "url": "https://github.com/justjavac/ReplaceGoogleCDN",
+  "description": "️ 一个 Chrome 插件：将 Google CDN 替换为国内的。",
+  "category": "other",
+  "tags": [
+    "cdn",
+    "chrome",
+    "chrome-extension",
+    "google"
+  ],
+  "github": "https://github.com/justjavac/ReplaceGoogleCDN",
+  "license": "GPL-3.0",
+  "stars": 3691,
+  "language": "JavaScript",
+  "pushed_at": "2026-07-06",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

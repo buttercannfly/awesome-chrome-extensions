@@ -1,0 +1,20 @@
+{
+  "name": "Chrome Extension Tools",
+  "url": "https://github.com/crxjs/chrome-extension-tools",
+  "description": "Build cross-browser extensions with native HMR and zero-config setup",
+  "category": "extension-frameworks",
+  "tags": [
+    "chrome-extension",
+    "javascript",
+    "manifest-v2",
+    "manifest-v3"
+  ],
+  "github": "https://github.com/crxjs/chrome-extension-tools",
+  "stars": 4189,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-10",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

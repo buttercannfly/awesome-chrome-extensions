@@ -1,0 +1,21 @@
+{
+  "name": "altair",
+  "url": "https://github.com/altair-graphql/altair",
+  "description": "️ A feature-rich GraphQL Client for all platforms.",
+  "category": "developer-tools",
+  "tags": [
+    "altair",
+    "angular",
+    "chrome-extension",
+    "desktop-apps"
+  ],
+  "github": "https://github.com/altair-graphql/altair",
+  "license": "MIT",
+  "stars": 5441,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-15",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

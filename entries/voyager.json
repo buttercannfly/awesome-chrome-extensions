@@ -1,0 +1,21 @@
+{
+  "name": "voyager",
+  "url": "https://github.com/voyager-crew/voyager",
+  "description": "Enhancement suite for Gemini, AI Studio, Claude, ChatGPT & DeepSeek — plus a prompt manager for any website, DeepSeek Harness included. / 面向 Gemini、AI Studio、Claude、ChatGPT 与 DeepSeek 的增强套件；其中的提示词管理器可用于任意网站，如...",
+  "category": "ai-browser-agents",
+  "tags": [
+    "ai-studio",
+    "browser-extension",
+    "bun",
+    "chat-management"
+  ],
+  "github": "https://github.com/voyager-crew/voyager",
+  "license": "GPL-3.0",
+  "stars": 20989,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

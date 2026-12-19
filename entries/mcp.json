@@ -1,0 +1,21 @@
+{
+  "name": "mcp",
+  "url": "https://github.com/BrowserMCP/mcp",
+  "description": "Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser",
+  "category": "ai-browser-agents",
+  "tags": [
+    "browser-automation",
+    "browser-extension",
+    "claude",
+    "cursor"
+  ],
+  "github": "https://github.com/BrowserMCP/mcp",
+  "license": "Apache-2.0",
+  "stars": 7513,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

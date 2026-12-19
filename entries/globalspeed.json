@@ -1,0 +1,20 @@
+{
+  "name": "globalSpeed",
+  "url": "https://github.com/polywock/globalSpeed",
+  "description": "Web extension to set a default speed for video and audio",
+  "category": "productivity-tabs",
+  "tags": [
+    "audio-speed",
+    "chrome-extension",
+    "firefox-addon",
+    "media-hotkeys"
+  ],
+  "github": "https://github.com/polywock/globalSpeed",
+  "stars": 2909,
+  "language": "TypeScript",
+  "pushed_at": "2026-11-24",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

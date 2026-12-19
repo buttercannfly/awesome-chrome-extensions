@@ -1,0 +1,21 @@
+{
+  "name": "Json Viewer",
+  "url": "https://github.com/tulios/json-viewer",
+  "description": "It is a Chrome extension for printing JSON and JSONP.",
+  "category": "developer-tools",
+  "tags": [
+    "chrome",
+    "chrome-extension",
+    "highlighter",
+    "javascript"
+  ],
+  "github": "https://github.com/tulios/json-viewer",
+  "license": "MIT",
+  "stars": 3456,
+  "language": "HTML",
+  "pushed_at": "2026-10-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

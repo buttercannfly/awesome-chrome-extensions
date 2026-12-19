@@ -1,0 +1,21 @@
+{
+  "name": "FeHelper",
+  "url": "https://github.com/zxlie/FeHelper",
+  "description": "FeHelper--Web前端助手（Awesome！Chrome & Firefox & MS-Edge Extension, All in one Toolbox!）",
+  "category": "ai-browser-agents",
+  "tags": [
+    "chatgpt",
+    "chrome-extension",
+    "code-beautify",
+    "code-compress"
+  ],
+  "github": "https://github.com/zxlie/FeHelper",
+  "license": "MIT",
+  "stars": 5694,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "TwitchNoSub",
+  "url": "https://github.com/besuper/TwitchNoSub",
+  "description": "An extension to watch sub only VOD on Twitch",
+  "category": "developer-tools",
+  "tags": [
+    "chrome-extension",
+    "extension",
+    "firefox-addon",
+    "stream"
+  ],
+  "github": "https://github.com/besuper/TwitchNoSub",
+  "license": "Apache-2.0",
+  "stars": 2883,
+  "language": "JavaScript",
+  "pushed_at": "2026-11-28",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

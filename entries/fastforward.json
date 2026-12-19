@@ -1,0 +1,21 @@
+{
+  "name": "FastForward",
+  "url": "https://github.com/FastForwardTeam/FastForward",
+  "description": "Don't waste your time with compliance. FastForward automatically skips annoying link shorteners.",
+  "category": "other",
+  "tags": [
+    "addon",
+    "chrome-extension",
+    "chromium-extension",
+    "extension"
+  ],
+  "github": "https://github.com/FastForwardTeam/FastForward",
+  "license": "Unlicense",
+  "stars": 3775,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-07",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

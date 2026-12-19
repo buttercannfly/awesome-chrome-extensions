@@ -1,0 +1,21 @@
+{
+  "name": "Nextai Translator",
+  "url": "https://github.com/nextai-translator/nextai-translator",
+  "description": "基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用 - Browser extension and cross-platform desktop application for translation based on ChatGPT API.",
+  "category": "ai-browser-agents",
+  "tags": [
+    "browser-extension",
+    "chatgpt",
+    "chrome-extension",
+    "openai"
+  ],
+  "github": "https://github.com/nextai-translator/nextai-translator",
+  "license": "AGPL-3.0",
+  "stars": 25138,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-12",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

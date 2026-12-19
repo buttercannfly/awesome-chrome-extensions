@@ -1,0 +1,21 @@
+{
+  "name": "dejavu",
+  "url": "https://github.com/appbaseio/dejavu",
+  "description": "A Web UI for Elasticsearch and OpenSearch: Import, browse and edit data with rich filters and query views, create reference search UIs.",
+  "category": "developer-tools",
+  "tags": [
+    "appbaseio",
+    "chrome-extension",
+    "database",
+    "database-gui"
+  ],
+  "github": "https://github.com/appbaseio/dejavu",
+  "license": "MIT",
+  "stars": 8463,
+  "language": "JavaScript",
+  "pushed_at": "2026-07-02",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

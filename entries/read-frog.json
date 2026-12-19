@@ -1,0 +1,21 @@
+{
+  "name": "Read Frog",
+  "url": "https://github.com/mengxi-ream/read-frog",
+  "description": "Read Frog - Open-source AI language learning & flashcards, an Immersive Translate alternative | 陪读蛙 - 开源 AI 语言学习与闪词卡，沉浸式翻译替代",
+  "category": "ai-browser-agents",
+  "tags": [
+    "anki",
+    "bilingual-subtitles",
+    "browser-extension",
+    "chinese"
+  ],
+  "github": "https://github.com/mengxi-ream/read-frog",
+  "license": "GPL-3.0",
+  "stars": 10745,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

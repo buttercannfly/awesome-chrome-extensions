@@ -1,0 +1,21 @@
+{
+  "name": "Design Extract",
+  "url": "https://github.com/Manavarya09/design-extract",
+  "description": "Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-platform emitters (iOS SwiftUI, Android Compose, Flutter,...",
+  "category": "ai-browser-agents",
+  "tags": [
+    "accessibility",
+    "agent-skill",
+    "ai",
+    "chrome-extension"
+  ],
+  "github": "https://github.com/Manavarya09/design-extract",
+  "license": "MIT",
+  "stars": 5359,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-09",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Authenticator",
+  "url": "https://github.com/Authenticator-Extension/Authenticator",
+  "description": "Authenticator generates 2-Step Verification codes in your browser.",
+  "category": "developer-tools",
+  "tags": [
+    "2fa",
+    "authenticator",
+    "chrome-extension",
+    "edge-extension"
+  ],
+  "github": "https://github.com/Authenticator-Extension/Authenticator",
+  "license": "MIT",
+  "stars": 4835,
+  "language": "TypeScript",
+  "pushed_at": "2026-11-10",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

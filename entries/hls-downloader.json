@@ -1,0 +1,21 @@
+{
+  "name": "Hls Downloader",
+  "url": "https://github.com/puemos/hls-downloader",
+  "description": "Web Extension for sniffing and downloading HTTP Live streams (HLS)",
+  "category": "developer-tools",
+  "tags": [
+    "chrome",
+    "chrome-extension",
+    "clean-architecture",
+    "hacktoberfest"
+  ],
+  "github": "https://github.com/puemos/hls-downloader",
+  "license": "MIT",
+  "stars": 2787,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-15",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

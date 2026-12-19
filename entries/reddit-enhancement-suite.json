@@ -1,0 +1,21 @@
+{
+  "name": "Reddit Enhancement Suite",
+  "url": "https://github.com/honestbleeps/Reddit-Enhancement-Suite",
+  "description": "Reddit Enhancement Suite",
+  "category": "other",
+  "tags": [
+    "chrome-extension",
+    "edge-extension",
+    "firefox-addon",
+    "firefox-extension"
+  ],
+  "github": "https://github.com/honestbleeps/Reddit-Enhancement-Suite",
+  "license": "GPL-3.0",
+  "stars": 4566,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

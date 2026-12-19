@@ -1,0 +1,21 @@
+{
+  "name": "SingleFile",
+  "url": "https://github.com/gildas-lormeau/SingleFile",
+  "description": "Web Extension for saving a faithful copy of a complete web page in a single HTML file",
+  "category": "developer-tools",
+  "tags": [
+    "annotations",
+    "archive",
+    "archiver",
+    "auto-save"
+  ],
+  "github": "https://github.com/gildas-lormeau/SingleFile",
+  "license": "AGPL-3.0",
+  "stars": 23197,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Darkument",
+  "url": "https://github.com/AhmadHassan-BTed/Darkument",
+  "description": "A sleek, privacy-focused browser extension that brings a native dark mode experience to online documents. Built with clean UI/UX principles for Chromium and Opera browsers to reduce eye strain and improve readability.",
+  "category": "privacy-security",
+  "tags": [
+    "browser-extension",
+    "chrome-extension",
+    "chrome-extensions",
+    "dark-mode"
+  ],
+  "github": "https://github.com/AhmadHassan-BTed/Darkument",
+  "license": "MIT",
+  "stars": 3973,
+  "language": "JavaScript",
+  "pushed_at": "2026-07-22",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

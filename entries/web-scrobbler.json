@@ -1,0 +1,21 @@
+{
+  "name": "Web Scrobbler",
+  "url": "https://github.com/web-scrobbler/web-scrobbler",
+  "description": "Scrobble music all around the web!",
+  "category": "other",
+  "tags": [
+    "chrome-extension",
+    "edge-addon",
+    "firefox-addon",
+    "hacktoberfest"
+  ],
+  "github": "https://github.com/web-scrobbler/web-scrobbler",
+  "license": "MIT",
+  "stars": 3102,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Return Youtube Dislike",
+  "url": "https://github.com/Anarios/return-youtube-dislike",
+  "description": "Chrome extension to return youtube dislikes",
+  "category": "productivity-tabs",
+  "tags": [
+    "chrome-extension",
+    "dislike",
+    "dislike-button",
+    "dislikes"
+  ],
+  "github": "https://github.com/Anarios/return-youtube-dislike",
+  "license": "GPL-3.0",
+  "stars": 13895,
+  "language": "JavaScript",
+  "pushed_at": "2026-11-30",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

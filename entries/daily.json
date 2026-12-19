@@ -1,0 +1,21 @@
+{
+  "name": "daily",
+  "url": "https://github.com/dailydotdev/daily",
+  "description": "daily.dev is the personalized developer news feed and community. Get the best tech content from all over the web in your browser new tab or on mobile. Free and open source.",
+  "category": "ai-browser-agents",
+  "tags": [
+    "ai",
+    "ai-news",
+    "browser-extension",
+    "chrome-extension"
+  ],
+  "github": "https://github.com/dailydotdev/daily",
+  "license": "AGPL-3.0",
+  "stars": 20187,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-13",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

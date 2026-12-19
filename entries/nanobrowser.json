@@ -1,0 +1,21 @@
+{
+  "name": "nanobrowser",
+  "url": "https://github.com/nanobrowser/nanobrowser",
+  "description": "Open-source AI agent for web automation. Use your real, logged-in browser to automate daily tasks.",
+  "category": "ai-browser-agents",
+  "tags": [
+    "agent",
+    "ai-agents",
+    "ai-tools",
+    "automation"
+  ],
+  "github": "https://github.com/nanobrowser/nanobrowser",
+  "license": "Apache-2.0",
+  "stars": 14608,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-04",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

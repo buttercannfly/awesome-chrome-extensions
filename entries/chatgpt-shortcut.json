@@ -1,0 +1,21 @@
+{
+  "name": "ChatGPT Shortcut",
+  "url": "https://github.com/rockbenben/ChatGPT-Shortcut",
+  "description": "Stop writing prompts from scratch — find, customize and reuse prompts for ChatGPT, Claude, Gemini and Cursor. ｜ 别再从头写提示词，现成的拿来就用，好用的收进自己的提示词库。",
+  "category": "ai-browser-agents",
+  "tags": [
+    "ai-prompt",
+    "ai-prompts",
+    "ai-tools",
+    "aigc"
+  ],
+  "github": "https://github.com/rockbenben/ChatGPT-Shortcut",
+  "license": "MIT",
+  "stars": 9051,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

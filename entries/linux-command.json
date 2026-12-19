@@ -1,0 +1,21 @@
+{
+  "name": "Linux Command",
+  "url": "https://github.com/jaywcjlove/linux-command",
+  "description": "Linux命令大全搜索工具，内容包含Linux命令手册、详解、学习、搜集。https://git.io/linux",
+  "category": "developer-tools",
+  "tags": [
+    "bash",
+    "chrome",
+    "chrome-extension",
+    "command-line"
+  ],
+  "github": "https://github.com/jaywcjlove/linux-command",
+  "license": "MIT",
+  "stars": 37427,
+  "language": "Markdown",
+  "pushed_at": "2026-12-13",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

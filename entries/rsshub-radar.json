@@ -1,0 +1,21 @@
+{
+  "name": "RSSHub Radar",
+  "url": "https://github.com/DIYgod/RSSHub-Radar",
+  "description": "Browser extension that simplifies finding and subscribing RSS and RSSHub",
+  "category": "seo-marketing-scraping",
+  "tags": [
+    "browser-extension",
+    "chrome-extension",
+    "firefox-addon",
+    "rss"
+  ],
+  "github": "https://github.com/DIYgod/RSSHub-Radar",
+  "license": "AGPL-3.0",
+  "stars": 7454,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

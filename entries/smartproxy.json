@@ -1,0 +1,21 @@
+{
+  "name": "SmartProxy",
+  "url": "https://github.com/salarcode/SmartProxy",
+  "description": "Firefox/Chrome browser extension. SmartProxy will automatically enable/disable proxy for the sites you visit, based on customizable patterns.",
+  "category": "developer-tools",
+  "tags": [
+    "browser-extension",
+    "chrome",
+    "chrome-extension",
+    "edge-extension"
+  ],
+  "github": "https://github.com/salarcode/SmartProxy",
+  "license": "GPL-3.0",
+  "stars": 2795,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

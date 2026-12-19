@@ -1,0 +1,21 @@
+{
+  "name": "SponsorBlock",
+  "url": "https://github.com/ajayyy/SponsorBlock",
+  "description": "Skip YouTube video sponsors (browser extension)",
+  "category": "privacy-security",
+  "tags": [
+    "adblock",
+    "adblocker",
+    "chrome",
+    "chrome-extension"
+  ],
+  "github": "https://github.com/ajayyy/SponsorBlock",
+  "license": "GPL-3.0",
+  "stars": 14382,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

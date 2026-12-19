@@ -1,0 +1,21 @@
+{
+  "name": "Search By Image",
+  "url": "https://github.com/dessant/search-by-image",
+  "description": "Browser extension for reverse image search, available for Chrome, Edge and Safari",
+  "category": "other",
+  "tags": [
+    "browser-extension",
+    "chrome-extension",
+    "firefox-extension",
+    "google"
+  ],
+  "github": "https://github.com/dessant/search-by-image",
+  "license": "GPL-3.0",
+  "stars": 3864,
+  "language": "JavaScript",
+  "pushed_at": "2026-06-27",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}
