@@ -5,5 +5,6 @@
 - [ ] The primary URL is live (`https://`), and any GitHub repo is public, non-archived, and non-fork.
 - [ ] Description is factual and neutral (15–260 chars, no hype wording).
 - [ ] Self-submission disclosed via `"affiliation": true` if applicable.
+- [ ] I have starred [`buttercannfly/awesome-chrome-extensions`](https://github.com/buttercannfly/awesome-chrome-extensions) (or will star right after opening to auto-unlock merge).
 
 > Once CI quality checks pass, starring [`buttercannfly/awesome-chrome-extensions`](https://github.com/buttercannfly/awesome-chrome-extensions) serves as a lightweight anti-spam check and **automatically unlocks & merges** this PR within ~20 seconds (no `/recheck` needed; `/recheck` also works as a fallback).
