@@ -12,6 +12,8 @@
 
 > **🤖 For AI Agents (First-Class Citizens):** Read [`AGENTS.md`](./AGENTS.md), [`CLAUDE.md`](./CLAUDE.md), or [`llms.txt`](./llms.txt) for exact schemas and copy-paste commands. Submit via zero-fork Issue or single-file PR (`entries/<slug>.json`) — valid entries pass automated live quality checks and **auto-merge in ~20 seconds** (no starring required) with an instant listing on [buttercannfly.github.io/awesome/chrome-extensions/](https://buttercannfly.github.io/awesome/chrome-extensions/).
 
+> ⭐ **Weekly live-verified & dead-link-free:** Bookmark this repo with a Star to follow fresh open-source tools — or open a zero-fork Issue to add yours in ~20s.
+
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/chrome-extensions/](https://buttercannfly.github.io/awesome/chrome-extensions/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
 **Catalog Health:** **80** live-verified entries · **80** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
@@ -67,6 +69,16 @@ gh issue create --repo buttercannfly/awesome-chrome-extensions \
 
 1. Add **only** `entries/<slug>.json` (copied from [`entries/_template.json`](./entries/_template.json)). Do **not** edit `README.md`, `index.json`, or `llms.txt` — CI regenerates them automatically after merging (single-bullet `README.md`-only PRs with zero deletions are also auto-converted safely).
 2. Open a PR against `main`. Valid entries pass automated live quality checks and auto-merge in ~20s.
+
+---
+
+## 🔥 Recently Active
+
+- [floccus](https://github.com/floccusaddon/floccus) — cloud: Sync your bookmarks privately across browsers and devices — `★8.8k` · `JavaScript` · `MPL-2.0` · `#bookmark` `#bookmarks` `#browser-bookmarks` · `pushed 2026-12-19`
+- [Github Chinese](https://github.com/setube/github-chinese) — 把 GitHub 界面翻译成简体中文、繁体中文的浏览器扩展，支持企业版站点；附带下载加速、搜索净化、自动加载、图片预览、下载次数、新标签页打开、下载文件夹、中文自述文件、更新时间着色（Chrome、Edge、Firefox、Safari） — `★2.8k` · `TypeScript` · `MIT` · `#chinese-localization` `#chrome-extension` `#edge-extension` · `pushed 2026-12-19`
+- [harper](https://github.com/Automattic/harper) — Offline, privacy-first grammar checker. Fast, open-source, Rust-powered — `★18.5k` · `Rust` · `Apache-2.0` · `#chrome-extension` `#developer-tools` `#english-language` · `pushed 2026-12-19`
+- [I Still Dont Care About Cookies](https://github.com/OhMyGuus/I-Still-Dont-Care-About-Cookies) — Debloated fork of the extension "I don't care about cookies" — `★4.3k` · `JavaScript` · `GPL-3.0` · `#browser-extension` `#chrome-extension` `#firefox` · `pushed 2026-12-19`
+- [OldTwitter](https://github.com/dimdenGD/OldTwitter) — Extension to return old Twitter layout from 2015 / 2018. — `★2.8k` · `JavaScript` · `#chrome` `#chrome-extension` `#chromium-extension` · `pushed 2026-12-19`
 
 ---
 
@@ -208,9 +220,9 @@ gh issue create --repo buttercannfly/awesome-chrome-extensions \
 
 ---
 
-## 🏷️ Listed Badge
+## 🏷️ Listed Badge (`Verified Partner` Featured Upgrade)
 
-If your project is listed in this directory, feel free to add this optional badge to your `README.md`:
+If your project is listed in this directory, add this optional badge to your `README.md` or homepage and comment `/verify-badge` on your merged Issue/PR (or wait for the weekly health check). Verified partners are automatically promoted to the **⭐ Featured & Verified** section at the top of this README and [buttercannfly.github.io/awesome/chrome-extensions/](https://buttercannfly.github.io/awesome/chrome-extensions/):
 
 [![Listed in Awesome Chrome Extensions](https://img.shields.io/badge/Listed_in-Awesome_Chrome_Extensions-2563eb?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/chrome-extensions/)
 
