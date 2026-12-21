@@ -30,10 +30,10 @@ ai-browser-agents, developer-tools, productivity-tabs, privacy-security, design-
 ## Top Entries (60 / 80)
 - [uBlock Origin](https://github.com/gorhill/uBlock) [★70.4k] (privacy-security): Efficient open-source wide-spectrum content blocker designed to be light on CPU and memory usage.
 - [Linux Command](https://github.com/jaywcjlove/linux-command) [★37.4k] (developer-tools): Linux命令大全搜索工具，内容包含Linux命令手册、详解、学习、搜集。https://git.io/linux
-- [OpenCLI](https://github.com/jackwener/OpenCLI) [★33.6k] (ai-browser-agents): Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
+- [OpenCLI](https://github.com/jackwener/OpenCLI) [★33.7k] (ai-browser-agents): Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
 - [Refined GitHub](https://github.com/refined-github/refined-github) [★32.7k] (developer-tools): Open-source browser extension that simplifies the GitHub interface and adds useful workflow features for developers.
 - [Nextai Translator](https://github.com/nextai-translator/nextai-translator) [★25.1k] (ai-browser-agents): 基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用 - Browser extension and cross-platform desktop application for translation based on ChatGPT API.
-- [Cat Catch](https://github.com/xifangczy/cat-catch) [★23.7k] (productivity-tabs): 猫抓 浏览器资源嗅探扩展 / cat-catch Browser Resource Sniffing Extension
+- [Cat Catch](https://github.com/xifangczy/cat-catch) [★23.8k] (productivity-tabs): 猫抓 浏览器资源嗅探扩展 / cat-catch Browser Resource Sniffing Extension
 - [SingleFile](https://github.com/gildas-lormeau/SingleFile) [★23.2k] (developer-tools): Web Extension for saving a faithful copy of a complete web page in a single HTML file
 - [Dark Reader](https://github.com/darkreader/darkreader) [★22.7k] (design-accessibility): Open-source browser extension that creates adjustable dark themes on websites for eye comfort and accessibility.
 - [voyager](https://github.com/voyager-crew/voyager) [★21k] (ai-browser-agents): Enhancement suite for Gemini, AI Studio, Claude, ChatGPT & DeepSeek — plus a prompt manager for any website, DeepSeek Harness included. / 面向 Gemini、AI Studio、Claude、ChatGPT 与 DeepSeek 的增强套件；其中的提示词管理器可用于任意网站，如...
@@ -46,9 +46,9 @@ ai-browser-agents, developer-tools, productivity-tabs, privacy-security, design-
 - [Return Youtube Dislike](https://github.com/Anarios/return-youtube-dislike) [★13.9k] (productivity-tabs): Chrome extension to return youtube dislikes
 - [Ext Saladict](https://github.com/crimx/ext-saladict) [★13.5k] (developer-tools): All-in-one professional pop-up dictionary and page translator which supports multiple search modes, page translations, new word notebook and PDF selection searching.
 - [plasmo](https://github.com/PlasmoHQ/plasmo) [★13.4k] (developer-tools): The Browser Extension Framework
-- [Google Qr Sms Helper](https://github.com/havenicec/google-qr-sms-helper) [★11.8k] (developer-tools): Chrome Extension (MV3) to switch Google's mandatory QR code verification back to standard 6-digit SMS verification via iPad Mini profile & [3,null,4] RPC fallback.
+- [Google Qr Sms Helper](https://github.com/havenicec/google-qr-sms-helper) [★11.9k] (developer-tools): Chrome Extension (MV3) to switch Google's mandatory QR code verification back to standard 6-digit SMS verification via iPad Mini profile & [3,null,4] RPC fallback.
 - [chatGPTBox](https://github.com/ChatGPTBox-dev/chatGPTBox) [★10.8k] (ai-browser-agents): Integrating ChatGPT into your browser deeply, everything you need is here
-- [Read Frog](https://github.com/mengxi-ream/read-frog) [★10.7k] (ai-browser-agents): Read Frog - Open-source AI language learning & flashcards, an Immersive Translate alternative | 陪读蛙 - 开源 AI 语言学习与闪词卡，沉浸式翻译替代
+- [Read Frog](https://github.com/mengxi-ream/read-frog) [★10.8k] (ai-browser-agents): Read Frog - Open-source AI language learning & flashcards, an Immersive Translate alternative | 陪读蛙 - 开源 AI 语言学习与闪词卡，沉浸式翻译替代
 - [buster](https://github.com/dessant/buster) [★9.4k] (other): Captcha solver extension for humans, available for Chrome, Edge and Firefox
 - [ChatGPT Shortcut](https://github.com/rockbenben/ChatGPT-Shortcut) [★9.1k] (ai-browser-agents): Stop writing prompts from scratch — find, customize and reuse prompts for ChatGPT, Claude, Gemini and Cursor. ｜ 别再从头写提示词，现成的拿来就用，好用的收进自己的提示词库。
 - [floccus](https://github.com/floccusaddon/floccus) [★8.8k] (seo-marketing-scraping): cloud: Sync your bookmarks privately across browsers and devices

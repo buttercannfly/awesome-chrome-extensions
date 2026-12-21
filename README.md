@@ -74,11 +74,11 @@ gh issue create --repo buttercannfly/awesome-chrome-extensions \
 
 ## 🔥 Recently Active
 
-- [floccus](https://github.com/floccusaddon/floccus) — cloud: Sync your bookmarks privately across browsers and devices — `★8.8k` · `JavaScript` · `MPL-2.0` · `#bookmark` `#bookmarks` `#browser-bookmarks` · `pushed 2026-12-19`
-- [Github Chinese](https://github.com/setube/github-chinese) — 把 GitHub 界面翻译成简体中文、繁体中文的浏览器扩展，支持企业版站点；附带下载加速、搜索净化、自动加载、图片预览、下载次数、新标签页打开、下载文件夹、中文自述文件、更新时间着色（Chrome、Edge、Firefox、Safari） — `★2.8k` · `TypeScript` · `MIT` · `#chinese-localization` `#chrome-extension` `#edge-extension` · `pushed 2026-12-19`
-- [harper](https://github.com/Automattic/harper) — Offline, privacy-first grammar checker. Fast, open-source, Rust-powered — `★18.5k` · `Rust` · `Apache-2.0` · `#chrome-extension` `#developer-tools` `#english-language` · `pushed 2026-12-19`
-- [I Still Dont Care About Cookies](https://github.com/OhMyGuus/I-Still-Dont-Care-About-Cookies) — Debloated fork of the extension "I don't care about cookies" — `★4.3k` · `JavaScript` · `GPL-3.0` · `#browser-extension` `#chrome-extension` `#firefox` · `pushed 2026-12-19`
-- [OldTwitter](https://github.com/dimdenGD/OldTwitter) — Extension to return old Twitter layout from 2015 / 2018. — `★2.8k` · `JavaScript` · `#chrome` `#chrome-extension` `#chromium-extension` · `pushed 2026-12-19`
+- [chatGPTBox](https://github.com/ChatGPTBox-dev/chatGPTBox) — Integrating ChatGPT into your browser deeply, everything you need is here — `★10.8k` · `JavaScript` · `MIT` · `#browser-extension` `#chatgpt` `#chrome-extension` · `pushed 2026-12-21`
+- [Dark Reader](https://github.com/darkreader/darkreader) — Open-source browser extension that creates adjustable dark themes on websites for eye comfort and accessibility. — `★22.7k` · `TypeScript` · `MIT` · `#dark-mode` `#accessibility` `#open-source` · `pushed 2026-12-21`
+- [extension.js](https://github.com/extension-js/extension.js) — The cross-browser extension framework. — `★5.2k` · `TypeScript` · `MIT` · `#browser-extension` `#build-tool` `#chrome-extension` · `pushed 2026-12-21`
+- [GEOFlow](https://github.com/yaojingang/GEOFlow) — Open-source GEO content engineering and multi-site distribution platform with AI quality inspection, illustrated admin help, hosted sites, browser-assisted publishing, and signed updates. — `★4.3k` · `PHP` · `AGPL-3.0` · `#ai` `#chrome-extension` `#cms` · `pushed 2026-12-21`
+- [I Still Dont Care About Cookies](https://github.com/OhMyGuus/I-Still-Dont-Care-About-Cookies) — Debloated fork of the extension "I don't care about cookies" — `★4.3k` · `JavaScript` · `GPL-3.0` · `#browser-extension` `#chrome-extension` `#firefox` · `pushed 2026-12-21`
 
 ---
 
@@ -116,13 +116,13 @@ gh issue create --repo buttercannfly/awesome-chrome-extensions \
 
 ### AI Copilots & Browser Automation Extensions
 
-- [OpenCLI](https://github.com/jackwener/OpenCLI) — Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives. — `★33.6k` · `JavaScript` · `Apache-2.0` · `#agent-browser` `#ai-agent` `#ai-agents`
+- [OpenCLI](https://github.com/jackwener/OpenCLI) — Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives. — `★33.7k` · `JavaScript` · `Apache-2.0` · `#agent-browser` `#ai-agent` `#ai-agents`
 - [Nextai Translator](https://github.com/nextai-translator/nextai-translator) — 基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用 - Browser extension and cross-platform desktop application for translation based on ChatGPT API. — `★25.1k` · `TypeScript` · `AGPL-3.0` · `#browser-extension` `#chatgpt` `#chrome-extension`
 - [voyager](https://github.com/voyager-crew/voyager) — Enhancement suite for Gemini, AI Studio, Claude, ChatGPT &amp; DeepSeek — plus a prompt manager for any website, DeepSeek Harness included. / 面向 Gemini、AI Studio、Claude、ChatGPT 与 DeepSeek 的增强套件；其中的提示词管理器可用于任意网站，如... — `★21k` · `TypeScript` · `GPL-3.0` · `#ai-studio` `#browser-extension` `#bun`
 - [daily](https://github.com/dailydotdev/daily) — daily.dev is the personalized developer news feed and community. Get the best tech content from all over the web in your browser new tab or on mobile. Free and open source. — `★20.2k` · `JavaScript` · `AGPL-3.0` · `#ai` `#ai-news` `#browser-extension`
 - [nanobrowser](https://github.com/nanobrowser/nanobrowser) — Open-source AI agent for web automation. Use your real, logged-in browser to automate daily tasks. — `★14.6k` · `TypeScript` · `Apache-2.0` · `#agent` `#ai-agents` `#ai-tools`
 - [chatGPTBox](https://github.com/ChatGPTBox-dev/chatGPTBox) — Integrating ChatGPT into your browser deeply, everything you need is here — `★10.8k` · `JavaScript` · `MIT` · `#browser-extension` `#chatgpt` `#chrome-extension`
-- [Read Frog](https://github.com/mengxi-ream/read-frog) — Read Frog - Open-source AI language learning &amp; flashcards, an Immersive Translate alternative \| 陪读蛙 - 开源 AI 语言学习与闪词卡，沉浸式翻译替代 — `★10.7k` · `TypeScript` · `GPL-3.0` · `#anki` `#bilingual-subtitles` `#browser-extension`
+- [Read Frog](https://github.com/mengxi-ream/read-frog) — Read Frog - Open-source AI language learning &amp; flashcards, an Immersive Translate alternative \| 陪读蛙 - 开源 AI 语言学习与闪词卡，沉浸式翻译替代 — `★10.8k` · `TypeScript` · `GPL-3.0` · `#anki` `#bilingual-subtitles` `#browser-extension`
 - [ChatGPT Shortcut](https://github.com/rockbenben/ChatGPT-Shortcut) — Stop writing prompts from scratch — find, customize and reuse prompts for ChatGPT, Claude, Gemini and Cursor. ｜ 别再从头写提示词，现成的拿来就用，好用的收进自己的提示词库。 — `★9.1k` · `TypeScript` · `MIT` · `#ai-prompt` `#ai-prompts` `#ai-tools`
 - [Page Assist](https://github.com/n4ze3m/page-assist) — Use your locally running AI models to assist you in your web browsing — `★8.4k` · `TypeScript` · `MIT` · `#chat-application` `#chrome-extension` `#localllm`
 - [mcp](https://github.com/BrowserMCP/mcp) — Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser — `★7.5k` · `TypeScript` · `Apache-2.0` · `#browser-automation` `#browser-extension` `#claude`
@@ -144,7 +144,7 @@ gh issue create --repo buttercannfly/awesome-chrome-extensions \
 - [SingleFile](https://github.com/gildas-lormeau/SingleFile) — Web Extension for saving a faithful copy of a complete web page in a single HTML file — `★23.2k` · `JavaScript` · `AGPL-3.0` · `#annotations` `#archive` `#archiver`
 - [Ext Saladict](https://github.com/crimx/ext-saladict) — All-in-one professional pop-up dictionary and page translator which supports multiple search modes, page translations, new word notebook and PDF selection searching. — `★13.5k` · `TypeScript` · `MIT` · `#chrome` `#chrome-extension` `#dictionaries`
 - [plasmo](https://github.com/PlasmoHQ/plasmo) — The Browser Extension Framework — `★13.4k` · `TypeScript` · `MIT` · `#browser-extension` `#bundler` `#chrome-extension`
-- [Google Qr Sms Helper](https://github.com/havenicec/google-qr-sms-helper) — Chrome Extension (MV3) to switch Google's mandatory QR code verification back to standard 6-digit SMS verification via iPad Mini profile &amp; \[3,null,4\] RPC fallback. — `★11.8k` · `JavaScript` · `MIT` · `#browser-automation` `#chrome-extension` `#google-auth`
+- [Google Qr Sms Helper](https://github.com/havenicec/google-qr-sms-helper) — Chrome Extension (MV3) to switch Google's mandatory QR code verification back to standard 6-digit SMS verification via iPad Mini profile &amp; \[3,null,4\] RPC fallback. — `★11.9k` · `JavaScript` · `MIT` · `#browser-automation` `#chrome-extension` `#google-auth`
 - [simpread](https://github.com/Kenshin/simpread) — 简悦 ( SimpRead ) - 让你瞬间进入沉浸式阅读的扩展 — `★8.8k` · `JavaScript` · `GPL-3.0` · `#chrome` `#chrome-extension` `#crx`
 - [dejavu](https://github.com/appbaseio/dejavu) — A Web UI for Elasticsearch and OpenSearch: Import, browse and edit data with rich filters and query views, create reference search UIs. — `★8.5k` · `JavaScript` · `MIT` · `#appbaseio` `#chrome-extension` `#database`
 - [Le Git Graph](https://github.com/NirmalScaria/le-git-graph) — Browser extension to add git graph to GitHub website. — `★5.8k` · `JavaScript` · `MIT` · `#chrome-extension` `#collaborate` `#git-graph`
@@ -156,19 +156,19 @@ gh issue create --repo buttercannfly/awesome-chrome-extensions \
 - [gmail.js](https://github.com/KartikTalwar/gmail.js) — Gmail JavaScript API — `★3.8k` · `JavaScript` · `MIT` · `#chrome-extension` `#gmail` `#javascript`
 - [Json Viewer](https://github.com/tulios/json-viewer) — It is a Chrome extension for printing JSON and JSONP. — `★3.5k` · `HTML` · `MIT` · `#chrome` `#chrome-extension` `#highlighter`
 - [funds](https://github.com/x2rr/funds) — 自选基金助手是一款Chrome扩展，用来快速获取关注基金的实时数据，查看自选基金的实时估值情况 — `★3.2k` · `Vue` · `GPL-3.0` · `#chrome` `#chrome-extension` `#echarts`
+- [Github Chinese](https://github.com/setube/github-chinese) — 把 GitHub 界面翻译成简体中文、繁体中文的浏览器扩展，支持企业版站点；附带下载加速、搜索净化、自动加载、图片预览、下载次数、新标签页打开、下载文件夹、中文自述文件、更新时间着色（Chrome、Edge、Firefox、Safari） — `★3k` · `TypeScript` · `MIT` · `#chinese-localization` `#chrome-extension` `#edge-extension`
 - [TwitchNoSub](https://github.com/besuper/TwitchNoSub) — An extension to watch sub only VOD on Twitch — `★2.9k` · `JavaScript` · `Apache-2.0` · `#chrome-extension` `#extension` `#firefox-addon`
-- [Github Chinese](https://github.com/setube/github-chinese) — 把 GitHub 界面翻译成简体中文、繁体中文的浏览器扩展，支持企业版站点；附带下载加速、搜索净化、自动加载、图片预览、下载次数、新标签页打开、下载文件夹、中文自述文件、更新时间着色（Chrome、Edge、Firefox、Safari） — `★2.8k` · `TypeScript` · `MIT` · `#chinese-localization` `#chrome-extension` `#edge-extension`
 - [Chrome Extension Typescript Starter](https://github.com/chibat/chrome-extension-typescript-starter) — Chrome Extension TypeScript Starter — `★2.8k` · `TypeScript` · `MIT` · `#boilerplate` `#chrome-extension` `#react`
 - [SmartProxy](https://github.com/salarcode/SmartProxy) — Firefox/Chrome browser extension. SmartProxy will automatically enable/disable proxy for the sites you visit, based on customizable patterns. — `★2.8k` · `TypeScript` · `GPL-3.0` · `#browser-extension` `#chrome` `#chrome-extension`
 - [Hls Downloader](https://github.com/puemos/hls-downloader) — Web Extension for sniffing and downloading HTTP Live streams (HLS) — `★2.8k` · `TypeScript` · `MIT` · `#chrome` `#chrome-extension` `#clean-architecture`
 
 ### Productivity, Tab Managers & Reading
 
-- [Cat Catch](https://github.com/xifangczy/cat-catch) — 猫抓 浏览器资源嗅探扩展 / cat-catch Browser Resource Sniffing Extension — `★23.7k` · `JavaScript` · `GPL-3.0` · `#chrome` `#chrome-extension` `#firefox`
+- [Cat Catch](https://github.com/xifangczy/cat-catch) — 猫抓 浏览器资源嗅探扩展 / cat-catch Browser Resource Sniffing Extension — `★23.8k` · `JavaScript` · `GPL-3.0` · `#chrome` `#chrome-extension` `#firefox`
 - [Immersive Translate](https://github.com/immersive-translate/immersive-translate) — 沉浸式双语网页翻译扩展 , 支持输入框翻译， 鼠标悬停翻译， PDF, Epub, 字幕文件, TXT 文件翻译 - Immersive Dual Web Page Translation Extension — `★20.1k` · `#chrome-extension` `#safari-extension` `#translation`
 - [Return Youtube Dislike](https://github.com/Anarios/return-youtube-dislike) — Chrome extension to return youtube dislikes — `★13.9k` · `JavaScript` · `GPL-3.0` · `#chrome-extension` `#dislike` `#dislike-button`
 - [Vimium C](https://github.com/gdh1995/vimium-c) — A keyboard shortcut browser extension for keyboard-based navigation and tab operations with an advanced omnibar — `★4.7k` · `TypeScript` · `#chrome-extension` `#edge-extension` `#firefox-webextension`
-- [Mdldm Maitian](https://github.com/CzzzzzzJ/mdldm-maitian) — 麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏 — `★3.2k` · `C` · `MIT` · `#automation` `#chrome-extension` `#creator-tools`
+- [Mdldm Maitian](https://github.com/CzzzzzzJ/mdldm-maitian) — 麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏 — `★3.3k` · `C` · `MIT` · `#automation` `#chrome-extension` `#creator-tools`
 - [yomitan](https://github.com/yomidevs/yomitan) — Pop-up dictionary browser extension for language learning. Successor to Yomichan. — `★3k` · `JavaScript` · `GPL-3.0` · `#anki` `#chrome` `#chrome-extension`
 - [globalSpeed](https://github.com/polywock/globalSpeed) — Web extension to set a default speed for video and audio — `★2.9k` · `TypeScript` · `#audio-speed` `#chrome-extension` `#firefox-addon`
 - [Control Panel For Twitter](https://github.com/insin/control-panel-for-twitter) — Browser extension which gives you more control over your Twitter timeline and adds missing features and UI improvements - for desktop and mobile — `★2.7k` · `JavaScript` · `#chrome-extension` `#edge-extension` `#firefox-addon`
