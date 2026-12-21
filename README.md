@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-chrome-extensions/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-chrome-extensions/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-80-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-81-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-chrome-extensions?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-chrome-extensions)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -16,7 +16,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/chrome-extensions/](https://buttercannfly.github.io/awesome/chrome-extensions/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **80** live-verified entries · **80** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **81** live-verified entries · **80** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -72,13 +72,9 @@ gh issue create --repo buttercannfly/awesome-chrome-extensions \
 
 ---
 
-## 🔥 Recently Active
+## 🆕 Recently Added
 
-- [chatGPTBox](https://github.com/ChatGPTBox-dev/chatGPTBox) — Integrating ChatGPT into your browser deeply, everything you need is here — `★10.8k` · `JavaScript` · `MIT` · `#browser-extension` `#chatgpt` `#chrome-extension` · `pushed 2026-12-21`
-- [Dark Reader](https://github.com/darkreader/darkreader) — Open-source browser extension that creates adjustable dark themes on websites for eye comfort and accessibility. — `★22.7k` · `TypeScript` · `MIT` · `#dark-mode` `#accessibility` `#open-source` · `pushed 2026-12-21`
-- [extension.js](https://github.com/extension-js/extension.js) — The cross-browser extension framework. — `★5.2k` · `TypeScript` · `MIT` · `#browser-extension` `#build-tool` `#chrome-extension` · `pushed 2026-12-21`
-- [GEOFlow](https://github.com/yaojingang/GEOFlow) — Open-source GEO content engineering and multi-site distribution platform with AI quality inspection, illustrated admin help, hosted sites, browser-assisted publishing, and signed updates. — `★4.3k` · `PHP` · `AGPL-3.0` · `#ai` `#chrome-extension` `#cms` · `pushed 2026-12-21`
-- [I Still Dont Care About Cookies](https://github.com/OhMyGuus/I-Still-Dont-Care-About-Cookies) — Debloated fork of the extension "I don't care about cookies" — `★4.3k` · `JavaScript` · `GPL-3.0` · `#browser-extension` `#chrome-extension` `#firefox` · `pushed 2026-12-21`
+- [Visual Timer for Google Slides](https://chromewebstore.google.com/detail/visual-timer-for-google-s/fnnbpemcahjlhihddlnbhlfnimbccghc) — Free Chrome extension that overlays a countdown and progress bar on Google Slides for timed classroom activities and presentations. — `#chrome-extension` `#google-slides` `#timer` · `2026-12-21`
 
 ---
 
@@ -88,7 +84,7 @@ gh issue create --repo buttercannfly/awesome-chrome-extensions \
 | --- | --- | ---: |
 | `ai-browser-agents` | AI Copilots &amp; Browser Automation Extensions | 20 |
 | `developer-tools` | Developer, GitHub &amp; Web DevTools Extensions | 22 |
-| `productivity-tabs` | Productivity, Tab Managers &amp; Reading | 8 |
+| `productivity-tabs` | Productivity, Tab Managers &amp; Reading | 9 |
 | `privacy-security` | Privacy, Ad-Blocking &amp; Security | 12 |
 | `design-accessibility` | Design, Color, CSS &amp; Accessibility | 5 |
 | `seo-marketing-scraping` | SEO, Research &amp; Data Capture Extensions | 3 |
@@ -101,7 +97,7 @@ gh issue create --repo buttercannfly/awesome-chrome-extensions \
 
 - [AI Copilots & Browser Automation Extensions](#ai-copilots-browser-automation-extensions) (20)
 - [Developer, GitHub & Web DevTools Extensions](#developer-github-web-devtools-extensions) (22)
-- [Productivity, Tab Managers & Reading](#productivity-tab-managers-reading) (8)
+- [Productivity, Tab Managers & Reading](#productivity-tab-managers-reading) (9)
 - [Privacy, Ad-Blocking & Security](#privacy-ad-blocking-security) (12)
 - [Design, Color, CSS & Accessibility](#design-color-css-accessibility) (5)
 - [SEO, Research & Data Capture Extensions](#seo-research-data-capture-extensions) (3)
@@ -172,6 +168,7 @@ gh issue create --repo buttercannfly/awesome-chrome-extensions \
 - [yomitan](https://github.com/yomidevs/yomitan) — Pop-up dictionary browser extension for language learning. Successor to Yomichan. — `★3k` · `JavaScript` · `GPL-3.0` · `#anki` `#chrome` `#chrome-extension`
 - [globalSpeed](https://github.com/polywock/globalSpeed) — Web extension to set a default speed for video and audio — `★2.9k` · `TypeScript` · `#audio-speed` `#chrome-extension` `#firefox-addon`
 - [Control Panel For Twitter](https://github.com/insin/control-panel-for-twitter) — Browser extension which gives you more control over your Twitter timeline and adds missing features and UI improvements - for desktop and mobile — `★2.7k` · `JavaScript` · `#chrome-extension` `#edge-extension` `#firefox-addon`
+- [Visual Timer for Google Slides](https://chromewebstore.google.com/detail/visual-timer-for-google-s/fnnbpemcahjlhihddlnbhlfnimbccghc) — Free Chrome extension that overlays a countdown and progress bar on Google Slides for timed classroom activities and presentations. — `#chrome-extension` `#google-slides` `#timer`
 
 ### Privacy, Ad-Blocking & Security
 
@@ -244,4 +241,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **80** · Updated: 2026-12-21_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **81** · Updated: 2026-12-21_

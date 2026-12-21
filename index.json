@@ -79,7 +79,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json"
     }
   ],
-  "entry_count": 80,
+  "entry_count": 81,
   "updated_at": "2026-12-21",
   "entries": [
     {
@@ -1824,6 +1824,24 @@
       "stars": 1295,
       "pushed_at": "2026-12-19",
       "language": "TypeScript"
+    },
+    {
+      "slug": "visual-timer-for-google-slides",
+      "name": "Visual Timer for Google Slides",
+      "url": "https://chromewebstore.google.com/detail/visual-timer-for-google-s/fnnbpemcahjlhihddlnbhlfnimbccghc",
+      "description": "Free Chrome extension that overlays a countdown and progress bar on Google Slides for timed classroom activities and presentations.",
+      "category": "productivity-tabs",
+      "tags": [
+        "chrome-extension",
+        "google-slides",
+        "timer",
+        "education"
+      ],
+      "affiliation": true,
+      "submitted_by": "honghui",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-21"
     }
   ]
 }

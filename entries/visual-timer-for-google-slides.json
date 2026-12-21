@@ -1,0 +1,17 @@
+{
+  "name": "Visual Timer for Google Slides",
+  "url": "https://chromewebstore.google.com/detail/visual-timer-for-google-s/fnnbpemcahjlhihddlnbhlfnimbccghc",
+  "description": "Free Chrome extension that overlays a countdown and progress bar on Google Slides for timed classroom activities and presentations.",
+  "category": "productivity-tabs",
+  "tags": [
+    "chrome-extension",
+    "google-slides",
+    "timer",
+    "education"
+  ],
+  "affiliation": true,
+  "submitted_by": "honghui",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-21"
+}
