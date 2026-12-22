@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json"
     }
   ],
-  "entry_count": 81,
+  "entry_count": 82,
   "updated_at": "2026-12-22",
   "entries": [
     {
@@ -1856,6 +1856,29 @@
       "stars": 1295,
       "pushed_at": "2026-12-19",
       "language": "TypeScript"
+    },
+    {
+      "slug": "contextcat-foreign-web-pdf-reader",
+      "name": "ContextCat Foreign Web & PDF Reader",
+      "url": "https://contextcat.app/read",
+      "description": "Open-source zero-tracking Manifest V3 extension with a Shadow DOM inline drawer to save foreign words in sentence context and open free A1-C1 graded stories across 39 languages.",
+      "category": "productivity-tabs",
+      "tags": [
+        "language-learning",
+        "reading",
+        "productivity",
+        "manifest-v3",
+        "open-source"
+      ],
+      "github": "https://github.com/leonvarga-dev/contextcat-chrome-extension",
+      "submitted_by": "leonvarga-dev",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2026-12-22",
+      "pushed_at": "2026-12-17",
+      "stars": 0,
+      "language": "JavaScript",
+      "license": "MIT"
     },
     {
       "slug": "visual-timer-for-google-slides",

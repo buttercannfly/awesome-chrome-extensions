@@ -1,6 +1,6 @@
 # 🧩 Awesome Chrome Extensions
 
-[![Entries](https://img.shields.io/badge/verified_entries-81-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-82-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-chrome-extensions?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-chrome-extensions)
 [![Health Check](https://github.com/buttercannfly/awesome-chrome-extensions/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-chrome-extensions/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/chrome-extensions/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/chrome-extensions/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/chrome-extensions/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`81` active · `80` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`82` active · `81` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -32,13 +32,14 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/chrome-extensions/feed.xml))
 
+- [ContextCat Foreign Web &amp; PDF Reader](https://contextcat.app/read) — Open-source zero-tracking Manifest V3 extension with a Shadow DOM inline drawer to save foreign words in sentence context and open free A1-C1 graded stories across 39 languages. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/leonvarga-dev/contextcat-chrome-extension) · `2026-12-22` · `#language-learning` `#reading` `#productivity`
 - [Visual Timer for Google Slides](https://chromewebstore.google.com/detail/visual-timer-for-google-s/fnnbpemcahjlhihddlnbhlfnimbccghc) — Free Chrome extension that overlays a countdown and progress bar on Google Slides for timed classroom activities and presentations. — `2026-12-21` · `#chrome-extension` `#google-slides` `#timer`
 
 ---
 
 ## 🧭 Jump to Category
 
-[AI Copilots & Browser Automation Extensions (20)](#ai-copilots-browser-automation-extensions) · [Developer, GitHub & Web DevTools Extensions (22)](#developer-github-web-devtools-extensions) · [Productivity, Tab Managers & Reading (9)](#productivity-tab-managers-reading) · [Privacy, Ad-Blocking & Security (12)](#privacy-ad-blocking-security) · [Design, Color, CSS & Accessibility (5)](#design-color-css-accessibility) · [SEO, Research & Data Capture Extensions (3)](#seo-research-data-capture-extensions) · [Extension Frameworks, Templates & SDKs (1)](#extension-frameworks-templates-sdks) · [Other Chrome & Chromium Extensions (9)](#other-chrome-chromium-extensions)
+[AI Copilots & Browser Automation Extensions (20)](#ai-copilots-browser-automation-extensions) · [Developer, GitHub & Web DevTools Extensions (22)](#developer-github-web-devtools-extensions) · [Productivity, Tab Managers & Reading (10)](#productivity-tab-managers-reading) · [Privacy, Ad-Blocking & Security (12)](#privacy-ad-blocking-security) · [Design, Color, CSS & Accessibility (5)](#design-color-css-accessibility) · [SEO, Research & Data Capture Extensions (3)](#seo-research-data-capture-extensions) · [Extension Frameworks, Templates & SDKs (1)](#extension-frameworks-templates-sdks) · [Other Chrome & Chromium Extensions (9)](#other-chrome-chromium-extensions)
 
 ---
 
@@ -104,6 +105,7 @@
 - [yomitan](https://github.com/yomidevs/yomitan) — Pop-up dictionary browser extension for language learning. Successor to Yomichan. — `★3k` · `JavaScript` · `GPL-3.0` · `#anki` `#chrome` `#chrome-extension`
 - [globalSpeed](https://github.com/polywock/globalSpeed) — Web extension to set a default speed for video and audio — `★2.9k` · `TypeScript` · `#audio-speed` `#chrome-extension` `#firefox-addon`
 - [Control Panel For Twitter](https://github.com/insin/control-panel-for-twitter) — Browser extension which gives you more control over your Twitter timeline and adds missing features and UI improvements - for desktop and mobile — `★2.7k` · `JavaScript` · `#chrome-extension` `#edge-extension` `#firefox-addon`
+- [ContextCat Foreign Web &amp; PDF Reader](https://contextcat.app/read) — Open-source zero-tracking Manifest V3 extension with a Shadow DOM inline drawer to save foreign words in sentence context and open free A1-C1 graded stories across 39 languages. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/leonvarga-dev/contextcat-chrome-extension) · `#language-learning` `#reading` `#productivity`
 - [Visual Timer for Google Slides](https://chromewebstore.google.com/detail/visual-timer-for-google-s/fnnbpemcahjlhihddlnbhlfnimbccghc) — Free Chrome extension that overlays a countdown and progress bar on Google Slides for timed classroom activities and presentations. — `#chrome-extension` `#google-slides` `#timer`
 
 ### Privacy, Ad-Blocking & Security
@@ -220,4 +222,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **81** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-22_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **82** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-22_

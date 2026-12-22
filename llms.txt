@@ -25,7 +25,7 @@ ai-browser-agents, developer-tools, productivity-tabs, privacy-security, design-
 - Remote MCP Server: https://awesome-directory-mcp.aipexassistant.workers.dev/mcp
 - AGENTS.md: https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/AGENTS.md
 - Schema: https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/submit.schema.json
-- Complete JSON Index (81 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json
+- Complete JSON Index (82 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json
 - Entry Template: https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/entries/_template.json
 
 ## Related Directories
@@ -33,7 +33,7 @@ ai-browser-agents, developer-tools, productivity-tabs, privacy-security, design-
 - https://github.com/buttercannfly/awesome-seo-tools — Technical SEO, GEO/AI Search, Rank Trackers & Growth Tools
 - https://github.com/buttercannfly/awesome-ai-tools — AI SaaS, Indie Apps, Media, Automation & Growth Tools
 
-## Top Active Entries (60 / 81)
+## Top Active Entries (60 / 82)
 - [uBlock Origin](https://github.com/gorhill/uBlock) [★70.4k] (privacy-security): Efficient open-source wide-spectrum content blocker designed to be light on CPU and memory usage.
 - [Linux Command](https://github.com/jaywcjlove/linux-command) [★37.4k] (developer-tools): Linux命令大全搜索工具，内容包含Linux命令手册、详解、学习、搜集。https://git.io/linux
 - [OpenCLI](https://github.com/jackwener/OpenCLI) [★33.7k] (ai-browser-agents): Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
@@ -95,4 +95,4 @@ ai-browser-agents, developer-tools, productivity-tabs, privacy-security, design-
 - [OpenBiliClaw](https://github.com/whiteguo233/OpenBiliClaw) [★4k] (ai-browser-agents): 你的全网内容推荐 Personal Agent：开源、跑在你自己电脑上，持续理解你，替你从 B站、小红书、抖音、YouTube、X、知乎、Reddit 等 14 个平台和任意网站找值得看的内容（支持 DeepSeek Harness 插件）。| Your personal agent for content recommendation across the web: open source, runs on your...
 - [privacybadger](https://github.com/EFForg/privacybadger) [★3.9k] (privacy-security): Privacy Badger is a browser extension made by EFF to stop companies from spying on you online
 
-_(Showing top 60 of 81 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json for the complete catalog.)_
+_(Showing top 60 of 82 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json for the complete catalog.)_
