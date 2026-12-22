@@ -1,114 +1,50 @@
 # 🧩 Awesome Chrome Extensions
 
-[![AI-First](https://img.shields.io/badge/AI--First-Agents_First--Class-7c3aed?style=flat-square)](./AGENTS.md)
-[![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
-[![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
-[![Health Check](https://github.com/buttercannfly/awesome-chrome-extensions/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-chrome-extensions/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-81-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-81-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-chrome-extensions?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-chrome-extensions)
+[![Health Check](https://github.com/buttercannfly/awesome-chrome-extensions/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-chrome-extensions/actions/workflows/health-check.yml)
+[![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/chrome-extensions/feed.xml)
+[![Web Hub](https://img.shields.io/badge/Web_UI-search_%26_copy_config-2563eb?style=flat-square)](https://buttercannfly.github.io/awesome/chrome-extensions/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
-> AI-first curated directory of AI browser extensions, developer tools, productivity, and privacy Chrome extensions — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).
+> Live-verified directory of open-source AI, developer, privacy & productivity Chrome extensions — dead-link-free, searchable UI & RSS.
 
-> **🤖 For AI Agents (First-Class Citizens):** Read [`AGENTS.md`](./AGENTS.md), [`CLAUDE.md`](./CLAUDE.md), or [`llms.txt`](./llms.txt) for exact schemas and copy-paste commands. Submit via zero-fork Issue or single-file PR (`entries/<slug>.json`) — valid entries pass automated live quality checks and **auto-merge in ~20 seconds** (no starring required) with an instant listing on [buttercannfly.github.io/awesome/chrome-extensions/](https://buttercannfly.github.io/awesome/chrome-extensions/).
+🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/chrome-extensions/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/chrome-extensions/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-> ⭐ **Weekly live-verified & dead-link-free:** Bookmark this repo with a Star to follow fresh open-source tools — or open a zero-fork Issue to add yours in ~20s.
-
-**Searchable Web Directory:** [buttercannfly.github.io/awesome/chrome-extensions/](https://buttercannfly.github.io/awesome/chrome-extensions/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
-**Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **81** live-verified entries · **80** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`81` active · `80` GitHub-verified · `0` stale in main list).
 
 ---
 
-## ✅ Automated CI Quality Checks
+## 🎯 Start Here: Essential Picks
 
-Instead of letting valid submissions sit in months-long manual PR queues, every Issue and PR runs through transparent automated checks (~15–30s) before merging:
-
-| Check | Rule |
-| --- | --- |
-| Live URL / Repo | Primary `https://` URL must respond cleanly (no 404/5xx, private IPs, or shorteners); GitHub repos must be public |
-| Repository Health | GitHub repos must be non-archived, non-disabled, and non-fork (submit upstream) |
-| Active Maintenance | Pushed within last **180 days** |
-| Schema & Duplicates | Strict JSON schema validation and normalized URL deduplication |
-| Anti-Fluff Hygiene | Neutral 15–260 char summary (no HTML/XSS, no `!!!`, no promotional hype phrasing) |
-| Project Star Minimum | **None** — new open-source tools are welcome |
-| Account Anti-Spam | Submitting GitHub account must be at least **7 days old** or have **≥ 1 public repository** (no starring or follow required) |
+| Project | Best For | Stars | Stack |
+| --- | --- | ---: | --- |
+| [**uBlock Origin**](https://github.com/gorhill/uBlock) | Gold-standard efficient open-source content blocker | ★70.4k | `JavaScript · GPL-3.0` |
+| [**Refined GitHub**](https://github.com/refined-github/refined-github) | Essential UI &amp; productivity upgrades for GitHub power users | ★32.7k | `TypeScript · MIT` |
+| [**Dark Reader**](https://github.com/darkreader/darkreader) | Customizable dark mode across virtually any website | ★22.7k | `TypeScript · MIT` |
+| [**SingleFile**](https://github.com/gildas-lormeau/SingleFile) | Saves faithful standalone single-HTML snapshots of any webpage | ★23.2k | `JavaScript · AGPL-3.0` |
+| [**OpenCLI**](https://github.com/jackwener/OpenCLI) | Turns logged-in websites into CLI &amp; agent-ready automations | ★33.7k | `JavaScript · Apache-2.0` |
+| [**daily**](https://github.com/dailydotdev/daily) | Personalized open-source developer news feed in your new tab | ★20.2k | `JavaScript · AGPL-3.0` |
 
 ---
 
-## ⚡ How to Submit (Humans & AI Agents)
+## 🔥 Rising & Fresh This Week
 
-### Option 1: Zero-Fork Issue Submission (Recommended)
+### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/chrome-extensions/feed.xml))
 
-Open a single Issue with JSON (or use the [Issue Form](https://github.com/buttercannfly/awesome-chrome-extensions/issues/new?template=submit.yml)). No fork or merge conflicts:
-
-```bash
-gh issue create --repo buttercannfly/awesome-chrome-extensions \
-  --title "[Submit] Example Chrome Extension" \
-  --label "submission" \
-  --body '{
-  "name": "Example Chrome Extension",
-  "url": "https://github.com/example/example-chrome-extension",
-  "description": "Lightweight Manifest V3 Chrome extension adding AI productivity workflows to any tab.",
-  "category": "ai-browser-agents",
-  "tags": [
-    "chrome-extension",
-    "mv3",
-    "ai"
-  ],
-  "github": "https://github.com/example/example-chrome-extension",
-  "license": "MIT",
-  "submitted_by_ai": true,
-  "agent": "claude-code"
-}'
-```
-
-> Prefer `curl`, YAML, Issue Forms, Markdown bullets, or `key: value`? See [`AGENTS.md`](./AGENTS.md). Valid submissions from humans and AI agents auto-merge in ~20 seconds with no starring required.
-
-### Option 2: Single-File PR
-
-1. Add **only** `entries/<slug>.json` (copied from [`entries/_template.json`](./entries/_template.json)). Do **not** edit `README.md`, `index.json`, or `llms.txt` — CI regenerates them automatically after merging (single-bullet `README.md`-only PRs with zero deletions are also auto-converted safely).
-2. Open a PR against `main`. Valid entries pass automated live quality checks and auto-merge in ~20s.
+- [Visual Timer for Google Slides](https://chromewebstore.google.com/detail/visual-timer-for-google-s/fnnbpemcahjlhihddlnbhlfnimbccghc) — Free Chrome extension that overlays a countdown and progress bar on Google Slides for timed classroom activities and presentations. — `2026-12-21` · `#chrome-extension` `#google-slides` `#timer`
 
 ---
 
-## 🆕 Recently Added
+## 🧭 Jump to Category
 
-- [Visual Timer for Google Slides](https://chromewebstore.google.com/detail/visual-timer-for-google-s/fnnbpemcahjlhihddlnbhlfnimbccghc) — Free Chrome extension that overlays a countdown and progress bar on Google Slides for timed classroom activities and presentations. — `#chrome-extension` `#google-slides` `#timer` · `2026-12-21`
-
----
-
-## 🗂️ Categories
-
-| Category ID | Title | Entries |
-| --- | --- | ---: |
-| `ai-browser-agents` | AI Copilots &amp; Browser Automation Extensions | 20 |
-| `developer-tools` | Developer, GitHub &amp; Web DevTools Extensions | 22 |
-| `productivity-tabs` | Productivity, Tab Managers &amp; Reading | 9 |
-| `privacy-security` | Privacy, Ad-Blocking &amp; Security | 12 |
-| `design-accessibility` | Design, Color, CSS &amp; Accessibility | 5 |
-| `seo-marketing-scraping` | SEO, Research &amp; Data Capture Extensions | 3 |
-| `extension-frameworks` | Extension Frameworks, Templates &amp; SDKs | 1 |
-| `other` | Other Chrome &amp; Chromium Extensions | 9 |
-
----
-
-## 📑 Contents
-
-- [AI Copilots & Browser Automation Extensions](#ai-copilots-browser-automation-extensions) (20)
-- [Developer, GitHub & Web DevTools Extensions](#developer-github-web-devtools-extensions) (22)
-- [Productivity, Tab Managers & Reading](#productivity-tab-managers-reading) (9)
-- [Privacy, Ad-Blocking & Security](#privacy-ad-blocking-security) (12)
-- [Design, Color, CSS & Accessibility](#design-color-css-accessibility) (5)
-- [SEO, Research & Data Capture Extensions](#seo-research-data-capture-extensions) (3)
-- [Extension Frameworks, Templates & SDKs](#extension-frameworks-templates-sdks) (1)
-- [Other Chrome & Chromium Extensions](#other-chrome-chromium-extensions) (9)
+[AI Copilots & Browser Automation Extensions (20)](#ai-copilots-browser-automation-extensions) · [Developer, GitHub & Web DevTools Extensions (22)](#developer-github-web-devtools-extensions) · [Productivity, Tab Managers & Reading (9)](#productivity-tab-managers-reading) · [Privacy, Ad-Blocking & Security (12)](#privacy-ad-blocking-security) · [Design, Color, CSS & Accessibility (5)](#design-color-css-accessibility) · [SEO, Research & Data Capture Extensions (3)](#seo-research-data-capture-extensions) · [Extension Frameworks, Templates & SDKs (1)](#extension-frameworks-templates-sdks) · [Other Chrome & Chromium Extensions (9)](#other-chrome-chromium-extensions)
 
 ---
 
 ## 📚 Directory
 
-> Entries inside each category are sorted by live GitHub stars (refreshed weekly via [`health-check.yml`](./.github/workflows/health-check.yml)).
+> Sorted by `Live-Verified` status, then live GitHub stars (refreshed weekly via [`health-check.yml`](./.github/workflows/health-check.yml)).
 
 ### AI Copilots & Browser Automation Extensions
 
@@ -217,28 +153,71 @@ gh issue create --repo buttercannfly/awesome-chrome-extensions \
 
 ---
 
-## 🏷️ Listed Badge (`Verified Partner` Featured Upgrade)
+## ⚡ Submit a Project (Humans & AI Agents — ~20s CI Auto-Merge)
 
-If your project is listed in this directory, add this optional badge to your `README.md` or homepage and comment `/verify-badge` on your merged Issue/PR (or wait for the weekly health check). Verified partners are automatically promoted to the **⭐ Featured & Verified** section at the top of this README and [buttercannfly.github.io/awesome/chrome-extensions/](https://buttercannfly.github.io/awesome/chrome-extensions/):
+Open a zero-fork Issue with JSON (or use the [Issue Form](https://github.com/buttercannfly/awesome-chrome-extensions/issues/new?template=submit.yml)). Valid submissions pass automated live URL & repo health checks and merge automatically in ~20 seconds — **no starring required**:
 
-[![Listed in Awesome Chrome Extensions](https://img.shields.io/badge/Listed_in-Awesome_Chrome_Extensions-2563eb?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/chrome-extensions/)
+```bash
+gh issue create --repo buttercannfly/awesome-chrome-extensions \
+  --title "[Submit] Example Chrome Extension" \
+  --label "submission" \
+  --body '{
+  "name": "Example Chrome Extension",
+  "url": "https://github.com/example/example-chrome-extension",
+  "description": "Lightweight Manifest V3 Chrome extension adding AI productivity workflows to any tab.",
+  "category": "ai-browser-agents",
+  "tags": [
+    "chrome-extension",
+    "mv3",
+    "ai"
+  ],
+  "github": "https://github.com/example/example-chrome-extension",
+  "license": "MIT",
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}'
+```
+
+> Full protocol, single-file PR guide (`entries/<slug>.json`), and status codes: [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
+
+<details>
+<summary>Automated CI Quality Checks & Fair-Listing Rules</summary>
+
+| Check | Rule |
+| --- | --- |
+| Live URL / Repo | Primary `https://` URL must respond cleanly (403/405/429 & MCP 406/OAuth-401 allowed with warning; 404/5xx rejected) |
+| Repository Health | GitHub repos must be public, non-archived, non-disabled, and non-fork (submit upstream) |
+| Active Maintenance | Pushed within last **180 days** |
+| Schema & Duplicates | Strict JSON schema validation and normalized URL deduplication |
+| Anti-Fluff Hygiene | Neutral 15–260 char summary (no HTML/XSS, no `!!!`, no promotional hype phrasing) |
+| Project Star Minimum | **None** — new open-source tools are welcome |
+| Account Anti-Spam | Account age ≥ **7 days** or ≥ **1 public repo** (no starring or follow required) |
+| Fair-Listing Limits | Max **2 entries/domain** and **3 entries/submitter** per repo (in-place updates allowed) |
+
+</details>
+
+---
+
+## 🏷️ Optional `Live-Verified` Badge (Featured Upgrade)
+
+Listed in this directory? Add this optional green badge to your `README.md` or homepage and comment `/verify-badge` on your merged Issue/PR to join **⭐ Featured & Verified** at the top of this README and [https://buttercannfly.github.io/awesome/chrome-extensions/](https://buttercannfly.github.io/awesome/chrome-extensions/):
+
+[![Live-Verified in Awesome Chrome Extensions](https://img.shields.io/badge/Live_Verified-Awesome_Chrome_Extensions-16a34a?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/chrome-extensions/)
 
 ```markdown
-[![Listed in Awesome Chrome Extensions](https://img.shields.io/badge/Listed_in-Awesome_Chrome_Extensions-2563eb?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/chrome-extensions/)
+[![Live-Verified in Awesome Chrome Extensions](https://img.shields.io/badge/Live_Verified-Awesome_Chrome_Extensions-16a34a?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/chrome-extensions/)
 ```
 
 ---
 
 ## 🔗 Related Directories
 
-Independent companion indexes for adjacent categories (browse or star only if useful):
-
-| Repository | Focus | Index |
-| --- | --- | --- |
-| [awesome-ai-agents](https://github.com/buttercannfly/awesome-ai-agents) | Autonomous Agents, Browser Agents &amp; Multi-Agent Frameworks | [`index.json`](https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json) |
-| [awesome-seo-tools](https://github.com/buttercannfly/awesome-seo-tools) | Technical SEO, GEO/AI Search, Rank Trackers &amp; Growth Tools | [`index.json`](https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json) |
-| [awesome-ai-tools](https://github.com/buttercannfly/awesome-ai-tools) | AI SaaS, Indie Apps, Media, Automation &amp; Growth Tools | [`index.json`](https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json) |
+| Repository | Focus | Web UI | RSS |
+| --- | --- | --- | --- |
+| [awesome-ai-agents](https://github.com/buttercannfly/awesome-ai-agents) | Autonomous Agents, Browser Agents &amp; Multi-Agent Frameworks | [Browse](https://buttercannfly.github.io/awesome/ai-agents/) | [RSS](https://buttercannfly.github.io/awesome/ai-agents/feed.xml) |
+| [awesome-seo-tools](https://github.com/buttercannfly/awesome-seo-tools) | Technical SEO, GEO/AI Search, Rank Trackers &amp; Growth Tools | [Browse](https://buttercannfly.github.io/awesome/seo-tools/) | [RSS](https://buttercannfly.github.io/awesome/seo-tools/feed.xml) |
+| [awesome-ai-tools](https://github.com/buttercannfly/awesome-ai-tools) | AI SaaS, Indie Apps, Media, Automation &amp; Growth Tools | [Browse](https://buttercannfly.github.io/awesome/ai-tools/) | [RSS](https://buttercannfly.github.io/awesome/ai-tools/feed.xml) |
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **81** · Updated: 2026-12-22_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **81** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-22_

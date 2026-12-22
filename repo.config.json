@@ -5,6 +5,35 @@
   "title": "Awesome Chrome Extensions",
   "emoji": "🧩",
   "tagline": "AI-first curated directory of AI browser extensions, developer tools, productivity, and privacy Chrome extensions — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
+  "consumer_tagline": "Live-verified directory of open-source AI, developer, privacy & productivity Chrome extensions — dead-link-free, searchable UI & RSS.",
+  "flagship": false,
+  "starter_picks": [
+    {
+      "slug": "ublock-origin",
+      "why": "Gold-standard efficient open-source content blocker"
+    },
+    {
+      "slug": "refined-github",
+      "why": "Essential UI & productivity upgrades for GitHub power users"
+    },
+    {
+      "slug": "darkreader",
+      "why": "Customizable dark mode across virtually any website"
+    },
+    {
+      "slug": "singlefile",
+      "why": "Saves faithful standalone single-HTML snapshots of any webpage"
+    },
+    {
+      "slug": "opencli",
+      "why": "Turns logged-in websites into CLI & agent-ready automations"
+    },
+    {
+      "slug": "daily",
+      "why": "Personalized open-source developer news feed in your new tab"
+    }
+  ],
+  "remote_mcp_url": "https://awesome-directory-mcp.aipexassistant.workers.dev/mcp",
   "description": "AI-first curated directory of AI browser extensions, developer tools, productivity, and privacy Chrome extensions — AI agents are first-class citizens with automated CI quality checks & ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
   "short_focus": "AI Browser Copilots, DevTools, Productivity & Privacy Chrome Extensions",
   "max_inactive_days": 180,
