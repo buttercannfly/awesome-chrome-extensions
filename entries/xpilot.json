@@ -1,0 +1,18 @@
+{
+  "name": "XPilot",
+  "url": "https://xpilot.one/en/",
+  "description": "Web hub for seven live X (Twitter) trend boards, cross-board topic filters, an advanced search builder, and a weighted 280-character counter, paired with a Manifest V3 Chrome sidebar extension for hourly view pace and local draft checks.",
+  "category": "productivity-tabs",
+  "tags": [
+    "chrome-extension",
+    "mv3",
+    "twitter",
+    "x",
+    "productivity"
+  ],
+  "affiliation": true,
+  "submitted_by": "xialeizhou77",
+  "submitted_by_ai": true,
+  "agent": "antigravity",
+  "added_at": "2026-12-28"
+}
