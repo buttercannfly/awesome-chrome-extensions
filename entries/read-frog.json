@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/mengxi-ream/read-frog",
   "license": "GPL-3.0",
-  "stars": 10763,
+  "stars": 10808,
   "language": "TypeScript",
-  "pushed_at": "2026-12-20",
+  "pushed_at": "2026-12-28",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 10763,
+  "stars_delta_7d": 45,
+  "checked_at": "2026-12-28"
 }

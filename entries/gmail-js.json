@@ -10,11 +10,14 @@
   ],
   "github": "https://github.com/KartikTalwar/gmail.js",
   "license": "MIT",
-  "stars": 3844,
+  "stars": 3843,
   "language": "JavaScript",
   "pushed_at": "2026-12-05",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 3844,
+  "stars_delta_7d": 0,
+  "checked_at": "2026-12-28"
 }

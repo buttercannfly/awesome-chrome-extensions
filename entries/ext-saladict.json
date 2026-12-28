@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/crimx/ext-saladict",
   "license": "MIT",
-  "stars": 13493,
+  "stars": 13499,
   "language": "TypeScript",
   "pushed_at": "2026-12-06",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 13493,
+  "stars_delta_7d": 6,
+  "checked_at": "2026-12-28"
 }

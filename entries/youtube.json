@@ -10,11 +10,14 @@
     "entertainment"
   ],
   "github": "https://github.com/code-charity/youtube",
-  "stars": 4732,
+  "stars": 4747,
   "language": "JavaScript",
   "pushed_at": "2026-12-18",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 4732,
+  "stars_delta_7d": 15,
+  "checked_at": "2026-12-28"
 }

@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/setube/github-chinese",
   "license": "MIT",
-  "stars": 2998,
+  "stars": 3537,
   "language": "TypeScript",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-27",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 2998,
+  "stars_delta_7d": 539,
+  "checked_at": "2026-12-28"
 }

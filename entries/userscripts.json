@@ -10,11 +10,14 @@
     "autopagerize"
   ],
   "github": "https://github.com/hoothin/UserScripts",
-  "stars": 4408,
+  "stars": 4415,
   "language": "JavaScript",
   "pushed_at": "2026-12-15",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 4408,
+  "stars_delta_7d": 7,
+  "checked_at": "2026-12-28"
 }

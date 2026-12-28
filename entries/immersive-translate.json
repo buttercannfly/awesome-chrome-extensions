@@ -10,10 +10,13 @@
     "userscript"
   ],
   "github": "https://github.com/immersive-translate/immersive-translate",
-  "stars": 20076,
-  "pushed_at": "2026-12-15",
+  "stars": 20275,
+  "pushed_at": "2026-12-24",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 20076,
+  "stars_delta_7d": 199,
+  "checked_at": "2026-12-28"
 }

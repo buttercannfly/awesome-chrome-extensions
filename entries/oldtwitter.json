@@ -10,11 +10,14 @@
     "firefox-addon"
   ],
   "github": "https://github.com/dimdenGD/OldTwitter",
-  "stars": 2783,
+  "stars": 2792,
   "language": "JavaScript",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-25",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 2783,
+  "stars_delta_7d": 9,
+  "checked_at": "2026-12-28"
 }

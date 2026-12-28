@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/NirmalScaria/le-git-graph",
   "license": "MIT",
-  "stars": 5850,
+  "stars": 5849,
   "language": "JavaScript",
   "pushed_at": "2026-07-25",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 5850,
+  "stars_delta_7d": 0,
+  "checked_at": "2026-12-28"
 }

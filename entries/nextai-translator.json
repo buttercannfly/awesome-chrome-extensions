@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/nextai-translator/nextai-translator",
   "license": "AGPL-3.0",
-  "stars": 25139,
+  "stars": 25152,
   "language": "TypeScript",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-27",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 25139,
+  "stars_delta_7d": 13,
+  "checked_at": "2026-12-28"
 }

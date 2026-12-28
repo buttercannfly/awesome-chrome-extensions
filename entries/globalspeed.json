@@ -10,11 +10,14 @@
     "media-hotkeys"
   ],
   "github": "https://github.com/polywock/globalSpeed",
-  "stars": 2912,
+  "stars": 2926,
   "language": "TypeScript",
-  "pushed_at": "2026-12-20",
+  "pushed_at": "2026-12-25",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 2912,
+  "stars_delta_7d": 14,
+  "checked_at": "2026-12-28"
 }

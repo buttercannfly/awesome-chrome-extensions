@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/havenicec/google-qr-sms-helper",
   "license": "MIT",
-  "stars": 11852,
+  "stars": 12038,
   "language": "JavaScript",
   "pushed_at": "2026-10-28",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 11852,
+  "stars_delta_7d": 186,
+  "checked_at": "2026-12-28"
 }

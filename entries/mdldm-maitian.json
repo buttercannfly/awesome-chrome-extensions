@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/CzzzzzzJ/mdldm-maitian",
   "license": "MIT",
-  "stars": 3262,
+  "stars": 3425,
   "language": "C",
-  "pushed_at": "2026-12-17",
+  "pushed_at": "2026-12-28",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 3262,
+  "stars_delta_7d": 163,
+  "checked_at": "2026-12-28"
 }

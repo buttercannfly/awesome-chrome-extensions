@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/n4ze3m/page-assist",
   "license": "MIT",
-  "stars": 8386,
+  "stars": 8407,
   "language": "TypeScript",
-  "pushed_at": "2026-12-20",
+  "pushed_at": "2026-12-27",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 8386,
+  "stars_delta_7d": 21,
+  "checked_at": "2026-12-28"
 }

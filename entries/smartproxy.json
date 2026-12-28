@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/salarcode/SmartProxy",
   "license": "GPL-3.0",
-  "stars": 2796,
+  "stars": 2797,
   "language": "TypeScript",
-  "pushed_at": "2026-12-16",
+  "pushed_at": "2026-12-27",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 2796,
+  "stars_delta_7d": 1,
+  "checked_at": "2026-12-28"
 }

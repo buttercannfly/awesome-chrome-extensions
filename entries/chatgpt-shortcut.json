@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/rockbenben/ChatGPT-Shortcut",
   "license": "MIT",
-  "stars": 9062,
+  "stars": 9082,
   "language": "TypeScript",
-  "pushed_at": "2026-12-17",
+  "pushed_at": "2026-12-28",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 9062,
+  "stars_delta_7d": 20,
+  "checked_at": "2026-12-28"
 }

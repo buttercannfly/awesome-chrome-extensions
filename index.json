@@ -131,9 +131,12 @@
       "submitted_by_ai": true,
       "agent": "seed",
       "added_at": "2026-12-19",
-      "stars": 70413,
-      "pushed_at": "2026-12-20",
-      "language": "JavaScript"
+      "stars": 70623,
+      "pushed_at": "2026-12-27",
+      "language": "JavaScript",
+      "stars_prev": 70413,
+      "stars_delta_7d": 210,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "linux-command",
@@ -149,13 +152,16 @@
       ],
       "github": "https://github.com/jaywcjlove/linux-command",
       "license": "MIT",
-      "stars": 37429,
+      "stars": 37449,
       "language": "Markdown",
-      "pushed_at": "2026-12-13",
+      "pushed_at": "2026-12-26",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 37429,
+      "stars_delta_7d": 20,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "opencli",
@@ -171,13 +177,16 @@
       ],
       "github": "https://github.com/jackwener/OpenCLI",
       "license": "Apache-2.0",
-      "stars": 33684,
+      "stars": 33891,
       "language": "JavaScript",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-23",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 33684,
+      "stars_delta_7d": 207,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "refined-github",
@@ -196,9 +205,12 @@
       "submitted_by_ai": true,
       "agent": "seed",
       "added_at": "2026-12-19",
-      "stars": 32663,
-      "pushed_at": "2026-12-19",
-      "language": "TypeScript"
+      "stars": 32690,
+      "pushed_at": "2026-12-28",
+      "language": "TypeScript",
+      "stars_prev": 32663,
+      "stars_delta_7d": 27,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "nextai-translator",
@@ -214,13 +226,16 @@
       ],
       "github": "https://github.com/nextai-translator/nextai-translator",
       "license": "AGPL-3.0",
-      "stars": 25139,
+      "stars": 25152,
       "language": "TypeScript",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 25139,
+      "stars_delta_7d": 13,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "cat-catch",
@@ -236,13 +251,16 @@
       ],
       "github": "https://github.com/xifangczy/cat-catch",
       "license": "GPL-3.0",
-      "stars": 23765,
+      "stars": 23910,
       "language": "JavaScript",
       "pushed_at": "2026-11-20",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 23765,
+      "stars_delta_7d": 145,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "singlefile",
@@ -258,13 +276,16 @@
       ],
       "github": "https://github.com/gildas-lormeau/SingleFile",
       "license": "AGPL-3.0",
-      "stars": 23224,
+      "stars": 23289,
       "language": "JavaScript",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 23224,
+      "stars_delta_7d": 65,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "darkreader",
@@ -283,9 +304,12 @@
       "submitted_by_ai": true,
       "agent": "seed",
       "added_at": "2026-12-19",
-      "stars": 22703,
-      "pushed_at": "2026-12-21",
-      "language": "TypeScript"
+      "stars": 22728,
+      "pushed_at": "2026-12-26",
+      "language": "TypeScript",
+      "stars_prev": 22703,
+      "stars_delta_7d": 25,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "voyager",
@@ -301,13 +325,39 @@
       ],
       "github": "https://github.com/voyager-crew/voyager",
       "license": "GPL-3.0",
-      "stars": 21011,
+      "stars": 21096,
       "language": "TypeScript",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-26",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 21011,
+      "stars_delta_7d": 85,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "immersive-translate",
+      "name": "Immersive Translate",
+      "url": "https://github.com/immersive-translate/immersive-translate",
+      "description": "沉浸式双语网页翻译扩展 , 支持输入框翻译， 鼠标悬停翻译， PDF, Epub, 字幕文件, TXT 文件翻译 - Immersive Dual Web Page Translation Extension",
+      "category": "productivity-tabs",
+      "tags": [
+        "chrome-extension",
+        "safari-extension",
+        "translation",
+        "userscript"
+      ],
+      "github": "https://github.com/immersive-translate/immersive-translate",
+      "stars": 20275,
+      "pushed_at": "2026-12-24",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 20076,
+      "stars_delta_7d": 199,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "daily",
@@ -323,33 +373,16 @@
       ],
       "github": "https://github.com/dailydotdev/daily",
       "license": "AGPL-3.0",
-      "stars": 20194,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-13",
+      "stars": 20202,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "immersive-translate",
-      "name": "Immersive Translate",
-      "url": "https://github.com/immersive-translate/immersive-translate",
-      "description": "沉浸式双语网页翻译扩展 , 支持输入框翻译， 鼠标悬停翻译， PDF, Epub, 字幕文件, TXT 文件翻译 - Immersive Dual Web Page Translation Extension",
-      "category": "productivity-tabs",
-      "tags": [
-        "chrome-extension",
-        "safari-extension",
-        "translation",
-        "userscript"
-      ],
-      "github": "https://github.com/immersive-translate/immersive-translate",
-      "stars": 20076,
-      "pushed_at": "2026-12-15",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 20194,
+      "stars_delta_7d": 8,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "screenity",
@@ -365,13 +398,16 @@
       ],
       "github": "https://github.com/alyssaxuu/screenity",
       "license": "GPL-3.0",
-      "stars": 19114,
+      "stars": 19128,
       "language": "JavaScript",
-      "pushed_at": "2026-11-25",
+      "pushed_at": "2026-12-24",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 19114,
+      "stars_delta_7d": 14,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "harper",
@@ -387,13 +423,16 @@
       ],
       "github": "https://github.com/Automattic/harper",
       "license": "Apache-2.0",
-      "stars": 18545,
+      "stars": 18653,
       "language": "Rust",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 18545,
+      "stars_delta_7d": 108,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "nanobrowser",
@@ -409,13 +448,16 @@
       ],
       "github": "https://github.com/nanobrowser/nanobrowser",
       "license": "Apache-2.0",
-      "stars": 14628,
+      "stars": 14685,
       "language": "TypeScript",
       "pushed_at": "2026-12-04",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 14628,
+      "stars_delta_7d": 57,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "sponsorblock",
@@ -431,13 +473,16 @@
       ],
       "github": "https://github.com/ajayyy/SponsorBlock",
       "license": "GPL-3.0",
-      "stars": 14398,
+      "stars": 14432,
       "language": "TypeScript",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 14398,
+      "stars_delta_7d": 34,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "return-youtube-dislike",
@@ -453,13 +498,16 @@
       ],
       "github": "https://github.com/Anarios/return-youtube-dislike",
       "license": "GPL-3.0",
-      "stars": 13896,
+      "stars": 13903,
       "language": "JavaScript",
-      "pushed_at": "2026-11-30",
+      "pushed_at": "2026-12-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 13896,
+      "stars_delta_7d": 7,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "ext-saladict",
@@ -475,13 +523,16 @@
       ],
       "github": "https://github.com/crimx/ext-saladict",
       "license": "MIT",
-      "stars": 13493,
+      "stars": 13499,
       "language": "TypeScript",
       "pushed_at": "2026-12-06",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 13493,
+      "stars_delta_7d": 6,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "plasmo",
@@ -519,13 +570,16 @@
       ],
       "github": "https://github.com/havenicec/google-qr-sms-helper",
       "license": "MIT",
-      "stars": 11852,
+      "stars": 12038,
       "language": "JavaScript",
       "pushed_at": "2026-10-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 11852,
+      "stars_delta_7d": 186,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "chatgptbox",
@@ -541,13 +595,16 @@
       ],
       "github": "https://github.com/ChatGPTBox-dev/chatGPTBox",
       "license": "MIT",
-      "stars": 10802,
+      "stars": 10809,
       "language": "JavaScript",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 10802,
+      "stars_delta_7d": 7,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "read-frog",
@@ -563,13 +620,16 @@
       ],
       "github": "https://github.com/mengxi-ream/read-frog",
       "license": "GPL-3.0",
-      "stars": 10763,
+      "stars": 10808,
       "language": "TypeScript",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 10763,
+      "stars_delta_7d": 45,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "buster",
@@ -585,13 +645,16 @@
       ],
       "github": "https://github.com/dessant/buster",
       "license": "GPL-3.0",
-      "stars": 9443,
+      "stars": 9452,
       "language": "JavaScript",
       "pushed_at": "2026-11-16",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 9443,
+      "stars_delta_7d": 9,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "chatgpt-shortcut",
@@ -607,13 +670,16 @@
       ],
       "github": "https://github.com/rockbenben/ChatGPT-Shortcut",
       "license": "MIT",
-      "stars": 9062,
+      "stars": 9082,
       "language": "TypeScript",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 9062,
+      "stars_delta_7d": 20,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "floccus",
@@ -629,13 +695,16 @@
       ],
       "github": "https://github.com/floccusaddon/floccus",
       "license": "MPL-2.0",
-      "stars": 8839,
+      "stars": 8870,
       "language": "JavaScript",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-24",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 8839,
+      "stars_delta_7d": 31,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "simpread",
@@ -651,13 +720,16 @@
       ],
       "github": "https://github.com/Kenshin/simpread",
       "license": "GPL-3.0",
-      "stars": 8759,
+      "stars": 8753,
       "language": "JavaScript",
       "pushed_at": "2026-09-05",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 8759,
+      "stars_delta_7d": 0,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "dejavu",
@@ -673,13 +745,16 @@
       ],
       "github": "https://github.com/appbaseio/dejavu",
       "license": "MIT",
-      "stars": 8462,
+      "stars": 8460,
       "language": "JavaScript",
       "pushed_at": "2026-07-02",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 8462,
+      "stars_delta_7d": 0,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "page-assist",
@@ -695,13 +770,16 @@
       ],
       "github": "https://github.com/n4ze3m/page-assist",
       "license": "MIT",
-      "stars": 8386,
+      "stars": 8407,
       "language": "TypeScript",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 8386,
+      "stars_delta_7d": 21,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "mcp",
@@ -717,13 +795,16 @@
       ],
       "github": "https://github.com/BrowserMCP/mcp",
       "license": "Apache-2.0",
-      "stars": 7524,
+      "stars": 7556,
       "language": "TypeScript",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 7524,
+      "stars_delta_7d": 32,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "rsshub-radar",
@@ -739,13 +820,16 @@
       ],
       "github": "https://github.com/DIYgod/RSSHub-Radar",
       "license": "AGPL-3.0",
-      "stars": 7454,
+      "stars": 7460,
       "language": "TypeScript",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-22",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 7454,
+      "stars_delta_7d": 6,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "stylus",
@@ -761,13 +845,16 @@
       ],
       "github": "https://github.com/openstyles/stylus",
       "license": "GPL-3.0",
-      "stars": 7083,
+      "stars": 7096,
       "language": "JavaScript",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 7083,
+      "stars_delta_7d": 13,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "web-clipper",
@@ -782,13 +869,16 @@
         "readability"
       ],
       "github": "https://github.com/webclipper/web-clipper",
-      "stars": 6888,
+      "stars": 6893,
       "language": "TypeScript",
       "pushed_at": "2026-12-20",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 6888,
+      "stars_delta_7d": 5,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "wechatsync",
@@ -804,13 +894,16 @@
       ],
       "github": "https://github.com/wechatsync/Wechatsync",
       "license": "GPL-3.0",
-      "stars": 6783,
+      "stars": 6811,
       "language": "TypeScript",
       "pushed_at": "2026-12-19",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 6783,
+      "stars_delta_7d": 28,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "ublacklist",
@@ -826,13 +919,16 @@
       ],
       "github": "https://github.com/iorate/ublacklist",
       "license": "MIT",
-      "stars": 6709,
+      "stars": 6713,
       "language": "TypeScript",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 6709,
+      "stars_delta_7d": 4,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "scriptcat",
@@ -848,13 +944,16 @@
       ],
       "github": "https://github.com/scriptscat/scriptcat",
       "license": "GPL-3.0",
-      "stars": 6139,
+      "stars": 6174,
       "language": "TypeScript",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 6139,
+      "stars_delta_7d": 35,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "qownnotes",
@@ -879,6 +978,31 @@
       "added_at": "2026-12-19"
     },
     {
+      "slug": "obsidian-clipper",
+      "name": "Obsidian Clipper",
+      "url": "https://github.com/obsidianmd/obsidian-clipper",
+      "description": "Highlight and capture the web in your favorite browser. The official Web Clipper extension for Obsidian.",
+      "category": "design-accessibility",
+      "tags": [
+        "brave",
+        "browser-extension",
+        "chrome",
+        "chrome-extension"
+      ],
+      "github": "https://github.com/obsidianmd/obsidian-clipper",
+      "license": "MIT",
+      "stars": 6004,
+      "language": "TypeScript",
+      "pushed_at": "2026-11-29",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 5924,
+      "stars_delta_7d": 80,
+      "checked_at": "2026-12-28"
+    },
+    {
       "slug": "chat-on-steroids",
       "name": "Chat On Steroids",
       "url": "https://github.com/totec448-spec/chat-on-steroids",
@@ -892,13 +1016,16 @@
       ],
       "github": "https://github.com/totec448-spec/chat-on-steroids",
       "license": "MIT",
-      "stars": 5977,
+      "stars": 5981,
       "language": "TypeScript",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 5977,
+      "stars_delta_7d": 4,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "pixivbatchdownloader",
@@ -914,35 +1041,16 @@
       ],
       "github": "https://github.com/xuejianxianzun/PixivBatchDownloader",
       "license": "GPL-3.0",
-      "stars": 5927,
+      "stars": 5939,
       "language": "TypeScript",
       "pushed_at": "2026-11-23",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "obsidian-clipper",
-      "name": "Obsidian Clipper",
-      "url": "https://github.com/obsidianmd/obsidian-clipper",
-      "description": "Highlight and capture the web in your favorite browser. The official Web Clipper extension for Obsidian.",
-      "category": "design-accessibility",
-      "tags": [
-        "brave",
-        "browser-extension",
-        "chrome",
-        "chrome-extension"
-      ],
-      "github": "https://github.com/obsidianmd/obsidian-clipper",
-      "license": "MIT",
-      "stars": 5924,
-      "language": "TypeScript",
-      "pushed_at": "2026-11-29",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 5927,
+      "stars_delta_7d": 12,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "gemini-watermark-remover",
@@ -958,13 +1066,16 @@
       ],
       "github": "https://github.com/GargantuaX/gemini-watermark-remover",
       "license": "MIT",
-      "stars": 5865,
+      "stars": 5879,
       "language": "JavaScript",
       "pushed_at": "2026-12-14",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 5865,
+      "stars_delta_7d": 14,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "le-git-graph",
@@ -980,13 +1091,16 @@
       ],
       "github": "https://github.com/NirmalScaria/le-git-graph",
       "license": "MIT",
-      "stars": 5850,
+      "stars": 5849,
       "language": "JavaScript",
       "pushed_at": "2026-07-25",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 5850,
+      "stars_delta_7d": 0,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "fehelper",
@@ -1002,13 +1116,16 @@
       ],
       "github": "https://github.com/zxlie/FeHelper",
       "license": "MIT",
-      "stars": 5694,
+      "stars": 5695,
       "language": "JavaScript",
       "pushed_at": "2026-12-16",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 5694,
+      "stars_delta_7d": 1,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "altair",
@@ -1024,13 +1141,16 @@
       ],
       "github": "https://github.com/altair-graphql/altair",
       "license": "MIT",
-      "stars": 5440,
+      "stars": 5441,
       "language": "TypeScript",
       "pushed_at": "2026-12-15",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 5440,
+      "stars_delta_7d": 1,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "design-extract",
@@ -1046,13 +1166,16 @@
       ],
       "github": "https://github.com/Manavarya09/design-extract",
       "license": "MIT",
-      "stars": 5377,
+      "stars": 5435,
       "language": "JavaScript",
       "pushed_at": "2026-12-09",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 5377,
+      "stars_delta_7d": 58,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "extension-js",
@@ -1068,13 +1191,16 @@
       ],
       "github": "https://github.com/extension-js/extension.js",
       "license": "MIT",
-      "stars": 5240,
+      "stars": 5246,
       "language": "TypeScript",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 5240,
+      "stars_delta_7d": 6,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "pangu-js",
@@ -1090,13 +1216,16 @@
       ],
       "github": "https://github.com/vinta/pangu.js",
       "license": "MIT",
-      "stars": 4878,
+      "stars": 4881,
       "language": "TypeScript",
-      "pushed_at": "2026-12-13",
+      "pushed_at": "2026-12-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 4878,
+      "stars_delta_7d": 3,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "authenticator",
@@ -1112,13 +1241,16 @@
       ],
       "github": "https://github.com/Authenticator-Extension/Authenticator",
       "license": "MIT",
-      "stars": 4836,
+      "stars": 4850,
       "language": "TypeScript",
       "pushed_at": "2026-11-10",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 4836,
+      "stars_delta_7d": 14,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "youtube",
@@ -1133,13 +1265,16 @@
         "entertainment"
       ],
       "github": "https://github.com/code-charity/youtube",
-      "stars": 4732,
+      "stars": 4747,
       "language": "JavaScript",
       "pushed_at": "2026-12-18",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 4732,
+      "stars_delta_7d": 15,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "vimium-c",
@@ -1154,13 +1289,16 @@
         "keyboard-assistance"
       ],
       "github": "https://github.com/gdh1995/vimium-c",
-      "stars": 4696,
+      "stars": 4701,
       "language": "TypeScript",
       "pushed_at": "2026-11-16",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 4696,
+      "stars_delta_7d": 5,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "formfilla",
@@ -1176,13 +1314,16 @@
       ],
       "github": "https://github.com/AhmadHassan-BTed/FormFilla",
       "license": "MIT",
-      "stars": 4612,
+      "stars": 4609,
       "language": "TypeScript",
       "pushed_at": "2026-12-06",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 4612,
+      "stars_delta_7d": 0,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "reddit-enhancement-suite",
@@ -1198,13 +1339,16 @@
       ],
       "github": "https://github.com/honestbleeps/Reddit-Enhancement-Suite",
       "license": "GPL-3.0",
-      "stars": 4568,
+      "stars": 4570,
       "language": "JavaScript",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-23",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 4568,
+      "stars_delta_7d": 2,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "userscripts",
@@ -1219,13 +1363,41 @@
         "autopagerize"
       ],
       "github": "https://github.com/hoothin/UserScripts",
-      "stars": 4408,
+      "stars": 4415,
       "language": "JavaScript",
       "pushed_at": "2026-12-15",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 4408,
+      "stars_delta_7d": 7,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "geoflow",
+      "name": "GEOFlow",
+      "url": "https://github.com/yaojingang/GEOFlow",
+      "description": "Open-source GEO content engineering and multi-site distribution platform with AI quality inspection, illustrated admin help, hosted sites, browser-assisted publishing, and signed updates.",
+      "category": "ai-browser-agents",
+      "tags": [
+        "ai",
+        "chrome-extension",
+        "cms",
+        "content-automation"
+      ],
+      "github": "https://github.com/yaojingang/GEOFlow",
+      "license": "AGPL-3.0",
+      "stars": 4390,
+      "language": "PHP",
+      "pushed_at": "2026-12-25",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 4317,
+      "stars_delta_7d": 73,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "leethub",
@@ -1247,29 +1419,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "geoflow",
-      "name": "GEOFlow",
-      "url": "https://github.com/yaojingang/GEOFlow",
-      "description": "Open-source GEO content engineering and multi-site distribution platform with AI quality inspection, illustrated admin help, hosted sites, browser-assisted publishing, and signed updates.",
-      "category": "ai-browser-agents",
-      "tags": [
-        "ai",
-        "chrome-extension",
-        "cms",
-        "content-automation"
-      ],
-      "github": "https://github.com/yaojingang/GEOFlow",
-      "license": "AGPL-3.0",
-      "stars": 4317,
-      "language": "PHP",
-      "pushed_at": "2026-12-21",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "i-still-dont-care-about-cookies",
@@ -1285,13 +1436,16 @@
       ],
       "github": "https://github.com/OhMyGuus/I-Still-Dont-Care-About-Cookies",
       "license": "GPL-3.0",
-      "stars": 4300,
+      "stars": 4303,
       "language": "JavaScript",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 4300,
+      "stars_delta_7d": 3,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "retire-js",
@@ -1307,13 +1461,16 @@
       ],
       "github": "https://github.com/RetireJS/retire.js",
       "license": "Apache-2.0",
-      "stars": 4234,
+      "stars": 4240,
       "language": "JavaScript",
-      "pushed_at": "2026-12-18",
+      "pushed_at": "2026-12-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 4234,
+      "stars_delta_7d": 6,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "chrome-extension-tools",
@@ -1328,13 +1485,16 @@
         "manifest-v3"
       ],
       "github": "https://github.com/crxjs/chrome-extension-tools",
-      "stars": 4189,
+      "stars": 4192,
       "language": "TypeScript",
-      "pushed_at": "2026-12-10",
+      "pushed_at": "2026-12-21",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 4189,
+      "stars_delta_7d": 3,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "browser-extension",
@@ -1350,35 +1510,16 @@
       ],
       "github": "https://github.com/libredirect/browser_extension",
       "license": "GPL-3.0",
-      "stars": 4128,
+      "stars": 4133,
       "language": "JSON",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-24",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "darkument",
-      "name": "Darkument",
-      "url": "https://github.com/AhmadHassan-BTed/Darkument",
-      "description": "A sleek, privacy-focused browser extension that brings a native dark mode experience to online documents. Built with clean UI/UX principles for Chromium and Opera browsers to reduce eye strain and improve readability.",
-      "category": "privacy-security",
-      "tags": [
-        "browser-extension",
-        "chrome-extension",
-        "chrome-extensions",
-        "dark-mode"
-      ],
-      "github": "https://github.com/AhmadHassan-BTed/Darkument",
-      "license": "MIT",
-      "stars": 3969,
-      "language": "JavaScript",
-      "pushed_at": "2026-07-22",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 4128,
+      "stars_delta_7d": 5,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "openbiliclaw",
@@ -1394,13 +1535,41 @@
       ],
       "github": "https://github.com/whiteguo233/OpenBiliClaw",
       "license": "MIT",
-      "stars": 3955,
+      "stars": 3975,
       "language": "Python",
-      "pushed_at": "2026-12-21",
+      "pushed_at": "2026-12-26",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 3955,
+      "stars_delta_7d": 20,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "darkument",
+      "name": "Darkument",
+      "url": "https://github.com/AhmadHassan-BTed/Darkument",
+      "description": "A sleek, privacy-focused browser extension that brings a native dark mode experience to online documents. Built with clean UI/UX principles for Chromium and Opera browsers to reduce eye strain and improve readability.",
+      "category": "privacy-security",
+      "tags": [
+        "browser-extension",
+        "chrome-extension",
+        "chrome-extensions",
+        "dark-mode"
+      ],
+      "github": "https://github.com/AhmadHassan-BTed/Darkument",
+      "license": "MIT",
+      "stars": 3961,
+      "language": "JavaScript",
+      "pushed_at": "2026-07-22",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 3969,
+      "stars_delta_7d": 0,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "privacybadger",
@@ -1415,13 +1584,16 @@
         "fingerprinting"
       ],
       "github": "https://github.com/EFForg/privacybadger",
-      "stars": 3917,
+      "stars": 3923,
       "language": "JavaScript",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-23",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 3917,
+      "stars_delta_7d": 6,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "search-by-image",
@@ -1437,13 +1609,16 @@
       ],
       "github": "https://github.com/dessant/search-by-image",
       "license": "GPL-3.0",
-      "stars": 3868,
+      "stars": 3884,
       "language": "JavaScript",
       "pushed_at": "2026-06-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 3868,
+      "stars_delta_7d": 16,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "gmail-js",
@@ -1458,13 +1633,16 @@
       ],
       "github": "https://github.com/KartikTalwar/gmail.js",
       "license": "MIT",
-      "stars": 3844,
+      "stars": 3843,
       "language": "JavaScript",
       "pushed_at": "2026-12-05",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 3844,
+      "stars_delta_7d": 0,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "h5player",
@@ -1480,13 +1658,16 @@
       ],
       "github": "https://github.com/xxxily/h5player",
       "license": "GPL-3.0",
-      "stars": 3810,
+      "stars": 3812,
       "language": "TypeScript",
       "pushed_at": "2026-08-22",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 3810,
+      "stars_delta_7d": 2,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "fastforward",
@@ -1502,13 +1683,16 @@
       ],
       "github": "https://github.com/FastForwardTeam/FastForward",
       "license": "Unlicense",
-      "stars": 3775,
+      "stars": 3777,
       "language": "JavaScript",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-21",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 3775,
+      "stars_delta_7d": 2,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "replacegooglecdn",
@@ -1524,13 +1708,41 @@
       ],
       "github": "https://github.com/justjavac/ReplaceGoogleCDN",
       "license": "GPL-3.0",
-      "stars": 3691,
+      "stars": 3694,
       "language": "JavaScript",
       "pushed_at": "2026-07-06",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 3691,
+      "stars_delta_7d": 3,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "github-chinese",
+      "name": "Github Chinese",
+      "url": "https://github.com/setube/github-chinese",
+      "description": "把 GitHub 界面翻译成简体中文、繁体中文的浏览器扩展，支持企业版站点；附带下载加速、搜索净化、自动加载、图片预览、下载次数、新标签页打开、下载文件夹、中文自述文件、更新时间着色（Chrome、Edge、Firefox、Safari）",
+      "category": "developer-tools",
+      "tags": [
+        "chinese-localization",
+        "chrome-extension",
+        "edge-extension",
+        "firefox-extension"
+      ],
+      "github": "https://github.com/setube/github-chinese",
+      "license": "MIT",
+      "stars": 3537,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-27",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 2998,
+      "stars_delta_7d": 539,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "json-viewer",
@@ -1552,28 +1764,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "chromium-web-store",
-      "name": "Chromium Web Store",
-      "url": "https://github.com/NeverDecaf/chromium-web-store",
-      "description": "Allows adding extensions from chrome web store on ungoogled-chromium. Also adds semi-automatic extension updating.",
-      "category": "other",
-      "tags": [
-        "chrome-extension",
-        "chromium",
-        "ungoogled-chromium"
-      ],
-      "github": "https://github.com/NeverDecaf/chromium-web-store",
-      "license": "MIT",
-      "stars": 3398,
-      "language": "JavaScript",
-      "pushed_at": "2026-09-06",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "mdldm-maitian",
@@ -1589,13 +1781,40 @@
       ],
       "github": "https://github.com/CzzzzzzJ/mdldm-maitian",
       "license": "MIT",
-      "stars": 3262,
+      "stars": 3425,
       "language": "C",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 3262,
+      "stars_delta_7d": 163,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "chromium-web-store",
+      "name": "Chromium Web Store",
+      "url": "https://github.com/NeverDecaf/chromium-web-store",
+      "description": "Allows adding extensions from chrome web store on ungoogled-chromium. Also adds semi-automatic extension updating.",
+      "category": "other",
+      "tags": [
+        "chrome-extension",
+        "chromium",
+        "ungoogled-chromium"
+      ],
+      "github": "https://github.com/NeverDecaf/chromium-web-store",
+      "license": "MIT",
+      "stars": 3402,
+      "language": "JavaScript",
+      "pushed_at": "2026-09-06",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 3398,
+      "stars_delta_7d": 4,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "funds",
@@ -1617,7 +1836,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "web-scrobbler",
@@ -1633,13 +1853,16 @@
       ],
       "github": "https://github.com/web-scrobbler/web-scrobbler",
       "license": "MIT",
-      "stars": 3102,
+      "stars": 3106,
       "language": "TypeScript",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 3102,
+      "stars_delta_7d": 4,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "yomitan",
@@ -1655,35 +1878,16 @@
       ],
       "github": "https://github.com/yomidevs/yomitan",
       "license": "GPL-3.0",
-      "stars": 3007,
+      "stars": 3017,
       "language": "JavaScript",
       "pushed_at": "2026-12-18",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "github-chinese",
-      "name": "Github Chinese",
-      "url": "https://github.com/setube/github-chinese",
-      "description": "把 GitHub 界面翻译成简体中文、繁体中文的浏览器扩展，支持企业版站点；附带下载加速、搜索净化、自动加载、图片预览、下载次数、新标签页打开、下载文件夹、中文自述文件、更新时间着色（Chrome、Edge、Firefox、Safari）",
-      "category": "developer-tools",
-      "tags": [
-        "chinese-localization",
-        "chrome-extension",
-        "edge-extension",
-        "firefox-extension"
-      ],
-      "github": "https://github.com/setube/github-chinese",
-      "license": "MIT",
-      "stars": 2998,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-19",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 3007,
+      "stars_delta_7d": 10,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "globalspeed",
@@ -1698,13 +1902,16 @@
         "media-hotkeys"
       ],
       "github": "https://github.com/polywock/globalSpeed",
-      "stars": 2912,
+      "stars": 2926,
       "language": "TypeScript",
-      "pushed_at": "2026-12-20",
+      "pushed_at": "2026-12-25",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 2912,
+      "stars_delta_7d": 14,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "twitchnosub",
@@ -1720,13 +1927,16 @@
       ],
       "github": "https://github.com/besuper/TwitchNoSub",
       "license": "Apache-2.0",
-      "stars": 2886,
+      "stars": 2891,
       "language": "JavaScript",
       "pushed_at": "2026-11-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 2886,
+      "stars_delta_7d": 5,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "chrome-extension-typescript-starter",
@@ -1748,7 +1958,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "smartproxy",
@@ -1764,13 +1975,16 @@
       ],
       "github": "https://github.com/salarcode/SmartProxy",
       "license": "GPL-3.0",
-      "stars": 2796,
+      "stars": 2797,
       "language": "TypeScript",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 2796,
+      "stars_delta_7d": 1,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "hls-downloader",
@@ -1786,13 +2000,16 @@
       ],
       "github": "https://github.com/puemos/hls-downloader",
       "license": "MIT",
-      "stars": 2788,
+      "stars": 2792,
       "language": "TypeScript",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-22",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 2788,
+      "stars_delta_7d": 4,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "oldtwitter",
@@ -1807,13 +2024,16 @@
         "firefox-addon"
       ],
       "github": "https://github.com/dimdenGD/OldTwitter",
-      "stars": 2783,
+      "stars": 2792,
       "language": "JavaScript",
-      "pushed_at": "2026-12-19",
+      "pushed_at": "2026-12-25",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 2783,
+      "stars_delta_7d": 9,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "control-panel-for-twitter",
@@ -1828,13 +2048,16 @@
         "legal-comedy"
       ],
       "github": "https://github.com/insin/control-panel-for-twitter",
-      "stars": 2744,
+      "stars": 2759,
       "language": "JavaScript",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-26",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 2744,
+      "stars_delta_7d": 15,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "aipex",
@@ -1853,9 +2076,12 @@
       "submitted_by_ai": true,
       "agent": "seed",
       "added_at": "2026-12-19",
-      "stars": 1295,
-      "pushed_at": "2026-12-19",
-      "language": "TypeScript"
+      "stars": 1297,
+      "pushed_at": "2026-12-28",
+      "language": "TypeScript",
+      "stars_prev": 1295,
+      "stars_delta_7d": 2,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "contextcat-foreign-web-pdf-reader",
@@ -1875,10 +2101,11 @@
       "submitted_by_ai": true,
       "agent": "antigravity",
       "added_at": "2026-12-22",
-      "pushed_at": "2026-12-17",
+      "pushed_at": "2026-12-23",
       "stars": 0,
       "language": "JavaScript",
-      "license": "MIT"
+      "license": "MIT",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "formise-zero-upload-pdf-toolkit",
@@ -1901,7 +2128,8 @@
       "pushed_at": "2026-12-17",
       "stars": 0,
       "language": "JavaScript",
-      "license": "MIT"
+      "license": "MIT",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "visual-timer-for-google-slides",
@@ -1919,7 +2147,8 @@
       "submitted_by": "honghui",
       "submitted_by_ai": true,
       "agent": "codex",
-      "added_at": "2026-12-21"
+      "added_at": "2026-12-21",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "xpilot",
@@ -1938,7 +2167,8 @@
       "submitted_by": "xialeizhou77",
       "submitted_by_ai": true,
       "agent": "antigravity",
-      "added_at": "2026-12-28"
+      "added_at": "2026-12-28",
+      "checked_at": "2026-12-28"
     }
   ]
 }

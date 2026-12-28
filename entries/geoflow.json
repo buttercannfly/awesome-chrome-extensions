@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/yaojingang/GEOFlow",
   "license": "AGPL-3.0",
-  "stars": 4317,
+  "stars": 4390,
   "language": "PHP",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-25",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 4317,
+  "stars_delta_7d": 73,
+  "checked_at": "2026-12-28"
 }

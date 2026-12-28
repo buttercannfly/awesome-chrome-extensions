@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/FastForwardTeam/FastForward",
   "license": "Unlicense",
-  "stars": 3775,
+  "stars": 3777,
   "language": "JavaScript",
-  "pushed_at": "2026-12-07",
+  "pushed_at": "2026-12-21",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 3775,
+  "stars_delta_7d": 2,
+  "checked_at": "2026-12-28"
 }

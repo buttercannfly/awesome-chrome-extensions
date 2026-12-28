@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/alyssaxuu/screenity",
   "license": "GPL-3.0",
-  "stars": 19114,
+  "stars": 19128,
   "language": "JavaScript",
-  "pushed_at": "2026-11-25",
+  "pushed_at": "2026-12-24",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 19114,
+  "stars_delta_7d": 14,
+  "checked_at": "2026-12-28"
 }
