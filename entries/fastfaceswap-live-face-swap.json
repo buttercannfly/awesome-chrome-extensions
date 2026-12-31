@@ -1,0 +1,17 @@
+{
+  "name": "FastFaceSwap: Live Face Swap",
+  "url": "https://chromewebstore.google.com/detail/jkpbpbdlefbdmdlmoaecbdgjhogolmmo",
+  "description": "Chrome extension for real-time webcam face swap and anime restyle in video calls, with a virtual camera for Google Meet and other web apps; rendering runs on cloud GPUs.",
+  "category": "other",
+  "tags": [
+    "chrome-extension",
+    "face-swap",
+    "virtual-camera",
+    "webcam",
+    "ai-video"
+  ],
+  "submitted_by": "fastfaceswap",
+  "submitted_by_ai": true,
+  "agent": "openbot",
+  "added_at": "2026-12-31"
+}

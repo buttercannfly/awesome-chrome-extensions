@@ -111,8 +111,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json"
     }
   ],
-  "entry_count": 84,
-  "updated_at": "2026-12-28",
+  "entry_count": 85,
+  "updated_at": "2026-12-31",
   "entries": [
     {
       "slug": "ublock-origin",
@@ -2130,6 +2130,24 @@
       "language": "JavaScript",
       "license": "MIT",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "fastfaceswap-live-face-swap",
+      "name": "FastFaceSwap: Live Face Swap",
+      "url": "https://chromewebstore.google.com/detail/jkpbpbdlefbdmdlmoaecbdgjhogolmmo",
+      "description": "Chrome extension for real-time webcam face swap and anime restyle in video calls, with a virtual camera for Google Meet and other web apps; rendering runs on cloud GPUs.",
+      "category": "other",
+      "tags": [
+        "chrome-extension",
+        "face-swap",
+        "virtual-camera",
+        "webcam",
+        "ai-video"
+      ],
+      "submitted_by": "fastfaceswap",
+      "submitted_by_ai": true,
+      "agent": "openbot",
+      "added_at": "2026-12-31"
     },
     {
       "slug": "visual-timer-for-google-slides",
